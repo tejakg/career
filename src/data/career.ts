@@ -1,5 +1,10 @@
 export const experience = [
-  { company:'GE HealthCare', role:'VCP Design Engineer - Mechanical', period:'Apr 2025 - Present', location:'Bengaluru, Karnataka', summary:'Variable-cost productivity and mechanical engineering for medical imaging, spanning supplier programs, V&V, manufacturing readiness and customer-critical hardware problem solving.', bullets:[
+  { company:'GE HealthCare', role:'Strategic Sourcing Leader – X-ray Tubes', period:'2026 - Present', location:'Bengaluru, Karnataka', summary:'Global strategic sourcing for X-ray tubes, connecting supplier strategy, cost productivity and engineering requirements for medical imaging.', bullets:[
+    'Lead sourcing strategy for the X-ray tube category across global suppliers.',
+    'Drive supplier development, localization and variable-cost productivity initiatives.',
+    'Partner with engineering, quality and supply chain teams to balance cost, quality, supply continuity and technical requirements.'
+  ]},
+  { company:'GE HealthCare', role:'VCP Design Engineer - Mechanical', period:'Apr 2025 - 2026', location:'Bengaluru, Karnataka', summary:'Variable-cost productivity and mechanical engineering for medical imaging, spanning supplier programs, V&V, manufacturing readiness and customer-critical hardware problem solving.', bullets:[
     'Lead verification and validation activities for mobile radiography and mammography systems.',
     'Support supplier transition, localization and productivity programs for critical mechanical components.',
     'Work through prototype assembly, supplier documentation, V&V and risk-retirement testing.',
@@ -34,6 +39,7 @@ export const projects = [
 ];
 
 export const skills = {
+  'Strategic Sourcing':['Category strategy','Supplier development','Cost optimization','Localization','Cross-functional supplier programs'],
   'Manufacturing & Productivity':['Value Stream Mapping','Manufacturing process improvement','Supplier transition','Localization','Fixture development','Cycle-time reduction','Cost reduction','Risk retirement'],
   'Automation & Programming':['Python','Hardware test automation','Engineering workflow automation','AI / LLM applications','Computer vision','Firmware development'],
   'Engineering & Simulation':['Mechanical engineering','CAD','Assembly process engineering','DELMIA simulation','IMU-based sensing','Precision tolerance control'],
