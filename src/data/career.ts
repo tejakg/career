@@ -1,13 +1,13 @@
 export const experience = [
-  { company:'GE HealthCare', role:'Strategic Sourcing Leader – X-ray Tubes', period:'2026 - Present', location:'Bengaluru, Karnataka', summary:'Global strategic sourcing for X-ray tubes, connecting supplier strategy, cost productivity and engineering requirements for medical imaging.', bullets:[
+  { company:'GE HealthCare', role:'Strategic Sourcing Leader – X-ray Tubes', period:'Sep 2026 - Present', location:'Bengaluru, Karnataka', summary:'Global strategic sourcing for X-ray tubes, connecting supplier strategy, cost productivity and engineering requirements for medical imaging.', bullets:[
     'Lead sourcing strategy for the X-ray tube category across global suppliers.',
     'Drive supplier development, localization and variable-cost productivity initiatives.',
     'Partner with engineering, quality and supply chain teams to balance cost, quality, supply continuity and technical requirements.'
   ]},
-  { company:'GE HealthCare', role:'VCP Design Engineer - Mechanical', period:'Apr 2025 - 2026', location:'Bengaluru, Karnataka', summary:'Variable-cost productivity and mechanical engineering for medical imaging, spanning supplier programs, V&V, manufacturing readiness and customer-critical hardware problem solving.', bullets:[
-    'Lead verification and validation activities for mobile radiography and mammography systems.',
-    'Support supplier transition, localization and productivity programs for critical mechanical components.',
-    'Work through prototype assembly, supplier documentation, V&V and risk-retirement testing.',
+  { company:'GE HealthCare', role:'VCP Design Engineer - Mechanical', period:'Apr 2025 - Aug 2026', location:'Bengaluru, Karnataka', summary:'Variable-cost productivity and mechanical engineering for medical imaging, spanning supplier programs, V&V, manufacturing readiness and customer-critical hardware problem solving.', bullets:[
+    'Led verification and validation activities for mobile radiography and mammography systems.',
+    'Supported supplier transition, localization and productivity programs for critical mechanical components.',
+    'Worked through prototype assembly, supplier documentation, V&V and risk-retirement testing.',
     'Designed a fixture-based strategy for a critical mobile X-ray tool that allowed shipment without a constrained assembly step, with field engineering completing the deferred assembly during commissioning to protect the customer timeline.'
   ]},
   { company:'Early-stage Engineering Startup', role:'Head of Engineering', period:'Oct 2024 - Mar 2025', location:'Mysuru, Karnataka', summary:'Led hands-on early-stage product engineering across electronics, PCB design, firmware and hardware/product development.', bullets:[
