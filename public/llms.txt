@@ -1,11 +1,11 @@
 # Teja K G
 
-> Professional engineering portfolio for Teja K G, a VCP Design Engineer - Mechanical at GE HealthCare in Bengaluru, working across manufacturing engineering, engineering productivity, automation, mechanical engineering, electronics, verification and validation, supplier engineering, medical devices and semiconductor equipment.
+> Professional engineering portfolio for Teja K G, a Strategic Sourcing Leader – X-ray Tubes at GE HealthCare in Bengaluru, working across manufacturing engineering, engineering productivity, automation, mechanical engineering, electronics, verification and validation, supplier engineering, medical devices and semiconductor equipment.
 
 ## Identity
 
 - Name: Teja K G
-- Current title: VCP Design Engineer - Mechanical
+- Current title: Strategic Sourcing Leader – X-ray Tubes
 - Current employer: GE HealthCare
 - Current location: Bengaluru, Karnataka, India
 - Website: https://teja.gowlla.in/
@@ -13,7 +13,7 @@
 - LinkedIn: https://www.linkedin.com/in/tejakg/
 - GitHub: https://github.com/tejakg
 - Education: B.E. Mechanical Engineering, The National Institute of Engineering, Mysuru, 2021
-- Primary positioning: Manufacturing Engineering + Engineering Productivity + Automation
+- Primary positioning: Strategic Sourcing + Supplier Development + Cost Productivity
 - Target domains: semiconductor equipment, medical devices, industrial automation, manufacturing technology
 
 ## Professional identity
@@ -24,7 +24,9 @@ Teja K G is a mechanical and manufacturing engineer who solves physical manufact
 
 ### GE HealthCare
 
-VCP Design Engineer - Mechanical, Apr 2025 - Present, Bengaluru, Karnataka. Variable-cost productivity and mechanical engineering for medical imaging, including mobile radiography and mammography, supplier transition/localization, prototype assembly, V&V, risk retirement and customer-critical hardware problem solving.
+Strategic Sourcing Leader – X-ray Tubes, 2026 - Present. Global supplier strategy, supplier development, localization and cost productivity for X-ray tubes.
+
+VCP Design Engineer - Mechanical, Apr 2025 - 2026, Bengaluru, Karnataka. Variable-cost productivity and mechanical engineering for medical imaging, including mobile radiography and mammography, supplier transition/localization, prototype assembly, V&V, risk retirement and customer-critical hardware problem solving.
 
 ### Early-stage Engineering Startup
 
@@ -60,6 +62,11 @@ Manufacturing Engineering Intern, Mar 2021 - Aug 2021, Bengaluru, Karnataka. Man
 - Test Procedure Instruction Automation: computer vision + LLM hackathon solution; finalist; estimated $120k/year opportunity.
 
 ## Core capabilities
+
+- Strategic sourcing
+- Category strategy
+- Supplier development
+- Cost optimization
 
 - Manufacturing engineering
 - Manufacturing productivity
