@@ -34,23 +34,23 @@ Strongest at physical engineering problems that cross disciplinary boundaries: u
 # Professional Experience
 
 ## GE HealthCare
-**Strategic Sourcing Leader – X-ray Tubes** | 2026 - Present  
+**Strategic Sourcing Leader – X-ray Tubes** | Sep 2026 - Present (from 1 September 2026)  
 Bengaluru, Karnataka
 
 - Lead global sourcing strategy for X-ray tubes.
 - Drive supplier development, localization and cost productivity initiatives.
 - Partner with engineering, quality and supply chain teams on supplier capability, technical requirements and supply continuity.
 
-**VCP Design Engineer - Mechanical** | Apr 2025 - 2026  
+**VCP Design Engineer - Mechanical** | Apr 2025 - Aug 2026  
 Bengaluru, Karnataka
 
 Variable-cost productivity and mechanical engineering for medical imaging, spanning supplier programs, manufacturing readiness, verification & validation, and customer-critical hardware problem solving.
 
-- Lead verification and validation activities for **mobile radiography and mammography systems**.
-- Support **supplier transition, localization and productivity programs** for critical mechanical components.
-- Work through prototype assembly, supplier documentation, V&V and risk-retirement testing.
+- Led verification and validation activities for **mobile radiography and mammography systems**.
+- Supported **supplier transition, localization and productivity programs** for critical mechanical components.
+- Worked through prototype assembly, supplier documentation, V&V and risk-retirement testing.
 - Designed a **fixture-based strategy for a critical mobile X-ray tool** that allowed shipment without a constrained assembly step, with field engineering completing the deferred assembly during commissioning to protect the customer timeline.
-- Work across engineering, manufacturing, supplier and field teams to resolve hardware issues while preserving the required engineering and validation path.
+- Worked across engineering, manufacturing, supplier and field teams to resolve hardware issues while preserving the required engineering and validation path.
 
 **Domain / compliance exposure:** medical imaging, supplier engineering, V&V, manufacturing readiness, risk retirement, FDA 21 CFR Part 820 environment, ISO 13485 environment, IEC 60601 environment.
 
