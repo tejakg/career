@@ -2,8 +2,8 @@
 import Layout from '../layouts/Layout.astro';
 import { experience, education } from '../data/career';
 ---
-<Layout title="Experience | Teja K G | Strategic Sourcing & Engineering" description="Professional experience of Teja K G across GE HealthCare and Lam Research, spanning manufacturing engineering, productivity, automation, supplier engineering, semiconductor equipment and medical imaging.">
-  <div class="page-intro"><div class="eyebrow">Experience</div><h1>From manufacturing engineering to strategic sourcing.</h1><p>From semiconductor equipment manufacturing to medical imaging, my work has moved from hands-on manufacturing engineering into variable-cost productivity, mechanical product engineering, supplier programs and V&amp;V, and now global strategic sourcing for X-ray tubes.</p><div class="profile-meta"><span>Bengaluru, Karnataka</span><span>GE HealthCare</span><span>Lam Research</span><span>Medical Devices</span><span>Semiconductor Equipment</span></div></div>
+<Layout title="Experience | Teja K G | Strategic Sourcing & Engineering" description="Professional experience of Teja K G across GE HealthCare and Lam Research, spanning global strategic sourcing, supplier development, manufacturing engineering, cost productivity and medical imaging.">
+  <div class="page-intro"><div class="eyebrow">Experience</div><h1>From manufacturing engineering to strategic sourcing.</h1><p>My career spans semiconductor equipment, early-stage product development and medical imaging. Since 1 September 2026, I lead global strategic sourcing for X-ray tubes at GE HealthCare.</p><div class="profile-meta"><span>Bengaluru, Karnataka</span><span>GE HealthCare</span><span>Lam Research</span><span>Medical Devices</span><span>Semiconductor Equipment</span></div></div>
   <section><div class="timeline">
     {experience.map((role) => <article class="role"><div class="meta"><strong>{role.company}</strong><br/>{role.period}<br/>{role.location}</div><div><h2>{role.role}</h2><p>{role.summary}</p><ul>{role.bullets.map(b => <li>{b}</li>)}</ul></div></article>)}
   </div></section>
