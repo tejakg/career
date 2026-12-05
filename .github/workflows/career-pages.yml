@@ -1,0 +1,90 @@
+name: Career site QA and GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: career-github-pages
+  cancel-in-progress: false
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install dependencies
+        run: |
+          if [ -f package-lock.json ]; then npm ci; else npm install --no-audit --no-fund; fi
+          npm install --no-save --package-lock=false playwright @axe-core/playwright
+      - name: Build Astro site
+        run: npm run build
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Test all pages and viewport sizes
+        run: |
+          npm run preview -- --host 127.0.0.1 --port 4321 > preview.log 2>&1 &
+          server=$!
+          trap 'kill "$server" || true' EXIT
+          for i in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:4321/ > /dev/null; then break; fi
+            sleep 1
+          done
+          curl --fail --silent http://127.0.0.1:4321/ > /dev/null
+          node scripts/site-qa.mjs
+      - name: Save QA screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: career-qa-screenshots
+          path: |
+            qa-results/
+            preview.log
+          if-no-files-found: ignore
+      - name: Upload tested static site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: build-and-test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy tested site to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+  production-check:
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --package-lock=false playwright @axe-core/playwright
+      - run: npx playwright install --with-deps chromium
+      - name: Confirm published site
+        run: |
+          for i in $(seq 1 12); do
+            if curl --fail --silent https://teja.gowlla.in/experience/ | grep -q '1 September 2026'; then break; fi
+            sleep 5
+          done
+          curl --fail --silent https://teja.gowlla.in/experience/ | grep -q '1 September 2026'
+          BASE_URL=https://teja.gowlla.in QA_OUTPUT=production-qa node scripts/site-qa.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: production-qa-screenshots
+          path: production-qa/
+          if-no-files-found: ignore
