@@ -1,6 +1,6 @@
 # Teja K G
 
-## VCP Design Engineer - Mechanical | Manufacturing Engineering | Automation | Engineering Productivity
+## Strategic Sourcing Leader – X-ray Tubes | Supplier Strategy | Cost Productivity
 
 Bengaluru, Karnataka  
 Email: teja@gowlla.in  
@@ -12,7 +12,7 @@ Portfolio: https://teja.gowlla.in/
 
 ## Professional Summary
 
-Mechanical and manufacturing engineer working across **manufacturing productivity, automation, electronics, verification & validation, and supplier engineering** for complex hardware in medical devices and semiconductor equipment.
+Strategic sourcing leader at GE HealthCare responsible for global X-ray tube sourcing, with an engineering background in supplier programs, cost productivity, manufacturing automation and regulated medical devices.
 
 Strongest at physical engineering problems that cross disciplinary boundaries: understand the process, quantify the loss, engineer the intervention, automate where useful, validate with evidence, and standardize the result.
 
@@ -34,7 +34,14 @@ Strongest at physical engineering problems that cross disciplinary boundaries: u
 # Professional Experience
 
 ## GE HealthCare
-**VCP Design Engineer - Mechanical** | Apr 2025 - Present  
+**Strategic Sourcing Leader – X-ray Tubes** | 2026 - Present  
+Bengaluru, Karnataka
+
+- Lead global sourcing strategy for X-ray tubes.
+- Drive supplier development, localization and cost productivity initiatives.
+- Partner with engineering, quality and supply chain teams on supplier capability, technical requirements and supply continuity.
+
+**VCP Design Engineer - Mechanical** | Apr 2025 - 2026  
 Bengaluru, Karnataka
 
 Variable-cost productivity and mechanical engineering for medical imaging, spanning supplier programs, manufacturing readiness, verification & validation, and customer-critical hardware problem solving.
@@ -130,6 +137,10 @@ Bengaluru, Karnataka
 
 # Technical Skills
 
+## Strategic Sourcing
+
+Category strategy, supplier development, cost optimization, localization and cross-functional supplier programs.
+
 ## Manufacturing Engineering
 
 Manufacturing process improvement, Value Stream Mapping, cycle-time reduction, cost reduction, manufacturing readiness, supplier transition, localization, prototype builds, fixture development, precision assembly, process control, risk retirement, root-cause problem solving.
@@ -170,6 +181,10 @@ The National Institute of Engineering, Mysuru, Karnataka
 
 # Target Roles
 
+- Strategic Sourcing Leader
+- Category Manager
+- Supplier Development Leader
+
 - Manufacturing Engineer
 - Manufacturing Automation Engineer
 - Engineering Productivity Engineer
@@ -209,7 +224,7 @@ Automation is not the objective by itself. The objective is to remove avoidable 
 
 # Career Positioning
 
-**Primary:** Manufacturing Engineering + Automation + Engineering Productivity  
+**Primary:** Strategic Sourcing + Supplier Development + Cost Productivity  
 **Secondary:** Semiconductor Equipment + Medical Devices + Supplier Engineering + V&V  
 **Differentiator:** Ability to move between physical manufacturing problems and software/electronics-based automation without treating them as separate engineering disciplines.
 
