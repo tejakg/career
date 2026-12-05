@@ -2,7 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import { skills } from '../data/career';
 ---
-<Layout title="Strategic Sourcing & Engineering Skills | Teja K G" description="Technical skills across manufacturing engineering, engineering productivity, automation, Python, simulation, verification and validation, supplier engineering, electronics and product engineering.">
-  <div class="page-intro"><div class="eyebrow">Skills</div><h1>Strategic sourcing and engineering capabilities.</h1><p>The toolkit spans category strategy, supplier development, cost optimization, manufacturing productivity, Python automation, simulation, hardware validation, supplier engineering, electronics and product engineering. The value comes from combining these capabilities around a physical engineering problem.</p></div>
+<Layout title="Strategic Sourcing & Engineering Skills | Teja K G" description="Strategic sourcing and technical skills across manufacturing engineering, engineering productivity, automation, Python, simulation, verification and validation, supplier engineering, electronics and product engineering.">
+  <div class="page-intro"><div class="eyebrow">Skills</div><h1>Capabilities and technical skills.</h1><p>Category strategy and supplier development supported by experience in regulated hardware, manufacturing processes, automation and engineering validation.</p></div>
   <section><div class="skill-grid">{Object.entries(skills).map(([name, list]) => <div class="skill"><h2>{name}</h2><div class="pill-list">{list.map(item => <span class="pill">{item}</span>)}</div></div>)}</div></section>
 </Layout>
