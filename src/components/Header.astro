@@ -3,7 +3,7 @@ const items = [['/','Home'],['/experience/','Experience'],['/projects/','Project
 const current = Astro.url.pathname.replace(/\/+$/, '') || '/';
 ---
 <header class="site-header"><div class="header-inner">
-<a class="brand" href="/" aria-label="TG Teja K G home"><span class="brand-mark" aria-hidden="true">TG</span><span>Teja K G</span></a>
+<a class="brand" href="/"><span class="brand-mark" aria-hidden="true"><svg width="25" height="18" viewBox="0 0 25 18" fill="none" focusable="false" aria-hidden="true"><path d="M2 4H12M7 4V14M22 5C17 1 13 5 13 9C13 13 17 16 22 13V9H18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Teja K G</span></a>
 <nav class="desktop-nav" aria-label="Primary navigation">{items.map(([href,label])=><a href={href} aria-current={current===(href.replace(/\/+$/,'')||'/')?'page':undefined}>{label}</a>)}</nav>
 <details class="mobile-nav"><summary>Menu <span aria-hidden="true">▾</span></summary><nav aria-label="Mobile navigation">{items.map(([href,label])=><a href={href} aria-current={current===(href.replace(/\/+$/,'')||'/')?'page':undefined}>{label}</a>)}</nav></details>
 </div></header>
