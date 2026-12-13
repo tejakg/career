@@ -27,6 +27,8 @@ try {
         assert.ok((await page.locator('h1').innerText()).trim(),'Empty H1');
         assert.ok((await page.title()).includes('Teja K G'),'Missing page title');
         assert.equal(await page.locator('main').count(),1,'Missing main landmark');
+        assert.ok(await page.locator('meta[name=description]').getAttribute('content'),'Missing description');
+        assert.ok((await page.locator('link[rel=canonical]').getAttribute('href')).startsWith('https://teja.gowlla.in/'),'Incorrect canonical');
         const metrics = await page.evaluate(() => ({
           viewport:document.documentElement.clientWidth,
           scroll:document.documentElement.scrollWidth,
@@ -44,7 +46,8 @@ try {
           await menu.locator('summary').click();
           assert.ok(await menu.getByRole('link',{name:'Experience',exact:true}).isVisible(),'Mobile menu link inaccessible');
           assert.equal(await menu.locator('nav a').count(),6);
-          await menu.locator('summary').click();
+          await page.keyboard.press('Escape');
+          assert.equal(await menu.getAttribute('open'),null,'Escape did not close mobile menu');
         }else{
           assert.ok(await page.locator('.desktop-nav').isVisible(),'Desktop navigation missing');
         }
@@ -80,7 +83,9 @@ try {
   for(const href of links){
     try{
       const url=new URL(href,base);
-      const response=await page.goto(url.href,{waitUntil:'domcontentloaded'});
+      const target=new URL(url); target.hash='';
+      await page.goto('about:blank');
+      const response=await page.goto(target.href,{waitUntil:'domcontentloaded'});
       assert.ok(response?.ok(),'HTTP '+response?.status());
       if(url.hash)assert.ok(await page.evaluate(id=>!!document.getElementById(id),decodeURIComponent(url.hash.slice(1))),'Missing fragment');
     }catch(e){errors.push('Link '+href+': '+e.message);}
