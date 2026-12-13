@@ -9,7 +9,7 @@ const isHome = Astro.url.pathname === '/';
 const siteName = 'Teja K G';
 const jsonLd = {
   '@context': 'https://schema.org', '@graph': [
-    {'@type':'Person','@id':'https://teja.gowlla.in/#person',name:'Teja K G',url:'https://teja.gowlla.in/',image:socialImage,email:'mailto:teja@gowlla.in',jobTitle:'Strategic Sourcing Leader – X-ray Tubes',description:'Strategic sourcing leader for X-ray tubes with a background in manufacturing engineering, supplier development, cost productivity and automation.',worksFor:{'@type':'Organization',name:'GE HealthCare'},alumniOf:{'@type':'CollegeOrUniversity',name:'The National Institute of Engineering'},address:{'@type':'PostalAddress',addressLocality:'Bengaluru',addressRegion:'Karnataka',addressCountry:'IN'},sameAs:['https://www.linkedin.com/in/tejakg/','https://github.com/tejakg'],knowsAbout:['Strategic Sourcing','Category Strategy','Supplier Development','Cost Optimization','Manufacturing Engineering','Engineering Productivity','Manufacturing Automation','Mechanical Engineering','Electronics','Python','Hardware Test Automation','Verification and Validation','Supplier Engineering','Medical Devices','Semiconductor Manufacturing','Fixture Development','DELMIA Simulation','AI and LLM Engineering']},
+    {'@type':'Person','@id':'https://teja.gowlla.in/#person',name:'Teja K G',url:'https://teja.gowlla.in/',image:'https://teja.gowlla.in/teja-headshot.jpg',email:'mailto:teja@gowlla.in',jobTitle:'Strategic Sourcing Leader – X-ray Tubes',description:'Strategic sourcing leader for X-ray tubes with a background in manufacturing engineering, supplier development, cost productivity and automation.',worksFor:{'@type':'Organization',name:'GE HealthCare'},alumniOf:{'@type':'CollegeOrUniversity',name:'The National Institute of Engineering'},address:{'@type':'PostalAddress',addressLocality:'Bengaluru',addressRegion:'Karnataka',addressCountry:'IN'},sameAs:['https://www.linkedin.com/in/tejakg/','https://github.com/tejakg'],knowsAbout:['Strategic Sourcing','Category Strategy','Supplier Development','Cost Optimization','Manufacturing Engineering','Engineering Productivity','Manufacturing Automation','Mechanical Engineering','Electronics','Python','Hardware Test Automation','Verification and Validation','Supplier Engineering','Medical Devices','Semiconductor Manufacturing','Fixture Development','DELMIA Simulation','AI and LLM Engineering']},
     {'@type':'WebSite','@id':'https://teja.gowlla.in/#website',url:'https://teja.gowlla.in/',name:siteName,description:'Professional engineering portfolio of Teja K G.',publisher:{'@id':'https://teja.gowlla.in/#person'}},
     {'@type':isHome?'ProfilePage':'WebPage','@id':`${canonical.toString()}#webpage`,url:canonical.toString(),name:title,description,isPartOf:{'@id':'https://teja.gowlla.in/#website'},...(isHome?{mainEntity:{'@id':'https://teja.gowlla.in/#person'}}:{})}
   ]
@@ -26,9 +26,8 @@ const jsonLd = {
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   </head>
   <body>
-    <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div><a class="skip-link" href="#main-content">Skip to content</a><Header /><div class="page-grid" aria-hidden="true"></div>
-    <main id="main-content"><slot /></main>
+    <a class="skip-link" href="#main-content">Skip to content</a><Header />
+    <main id="main-content" tabindex="-1"><slot /></main>
     <footer class="site-footer"><div><strong>Teja K G</strong><span> · Strategic Sourcing Leader, GE HealthCare</span></div><div class="footer-links"><a href="https://www.linkedin.com/in/tejakg/" rel="me">LinkedIn</a><span>·</span><a href="mailto:teja@gowlla.in">Email</a><span>·</span><span>© {new Date().getFullYear()}</span></div></footer>
-    <script>const updateProgress=()=>{const max=document.documentElement.scrollHeight-window.innerHeight,pct=max>0?(window.scrollY/max)*100:0;document.getElementById('scroll-progress-bar')?.setAttribute('style',`width:${pct}%`)};window.addEventListener('scroll',updateProgress,{passive:true});updateProgress();</script>
   </body>
 </html>
