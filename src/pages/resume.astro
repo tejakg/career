@@ -1,18 +1,35 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { contact, education, experience, skills } from '../data/career';
+import Icon from '../components/Icon.astro';
+import { contact, education, experience, resumeSummary } from '../data/career';
 ---
-<Layout title="Resume | Teja K G | Strategic Sourcing Leader" description="Resume of Teja K G, Strategic Sourcing Leader – X-ray Tubes at GE HealthCare with experience across manufacturing engineering, automation, semiconductor equipment, medical devices, V&V and supplier engineering.">
-  <div class="page-intro"><div class="eyebrow">Resume</div><h1>Professional résumé.</h1><p>Career history, core capabilities and selected engineering achievements.</p></div>
-  <div class="resume-toolbar actions"><button type="button" class="button primary" id="print-resume">Print / save as PDF</button><a class="button" href="https://github.com/tejakg/career/blob/main/Resume.md">View text résumé →</a></div>
-  <section><div class="resume-shell"><article class="resume-card">
-    <h2>Teja K G</h2><p class="resume-title"><strong>Strategic Sourcing Leader – X-ray Tubes</strong></p><p class="muted">Bengaluru, Karnataka · Strategic Sourcing · Supplier Development · Cost Productivity</p><p class="resume-contact"><a href={`mailto:${contact.email}`}>{contact.email}</a> · <a href={contact.linkedin}>LinkedIn</a> · <a href={contact.website}>teja.gowlla.in</a></p>
-    <h3>Profile</h3><p>Strategic sourcing leader for X-ray tubes at GE HealthCare, combining global supplier strategy, supplier development and cost productivity with hands-on manufacturing and product engineering experience across medical imaging and semiconductor equipment.</p>
-    <h3>Selected engineering impact</h3><div class="metric-grid"><div class="metric-card"><div class="metric-value">90%</div><strong>Cycle-time reduction</strong><span>IMU-based fixture</span></div><div class="metric-card"><div class="metric-value">$1M+</div><strong>Annual savings</strong><span>Fixture/process improvement</span></div><div class="metric-card"><div class="metric-value">50%</div><strong>Test-cycle reduction</strong><span>Python automation</span></div><div class="metric-card"><div class="metric-value">30%</div><strong>Less trial-and-error</strong><span>DELMIA simulation</span></div></div>
-    <h3>Experience</h3>{experience.map((role)=><div class="role-block"><div class="role"><div class="meta"><strong>{role.company}</strong><br/>{role.period}<br/>{role.location}</div><div><h3>{role.role}</h3><p>{role.summary}</p><ul>{role.bullets.map(b=><li>{b}</li>)}</ul></div></div></div>)}
-    <h3>Education</h3><p><strong>{education.degree}, {education.specialization}</strong><br/>{education.institution} · {education.location} · {education.year}</p>
-    <h3>Core skills</h3>{Object.entries(skills).map(([name,list])=><p><strong>{name}:</strong> {list.join('; ')}</p>)}
+<Layout title="Teja K G | Strategic Sourcing Leader | Résumé" description="One-page résumé of Teja K G. Global supplier strategy, contract execution and business cases at GE HealthCare. Prior engineering work at Lam Research.">
+  <header class="resume-actions">
+    <div class="kicker">Résumé</div>
+    <div class="actions">
+      <a class="button primary" href={contact.pdf} download><Icon name="file"/>Download PDF</a>
+      <button type="button" class="button" id="print-resume"><Icon name="print"/>Print / save as PDF</button>
+    </div>
+  </header>
+  <article class="resume">
+    <h1>Teja K G</h1>
+    <div class="job">Strategic Sourcing Leader · GE HealthCare</div>
+    <div class="details">
+      <span>{contact.location}</span><a href={'mailto:' + contact.email}>{contact.email}</a>
+      <a href={contact.linkedin}>linkedin.com/in/tejakg</a><a href={contact.website}>teja.gowlla.in</a>
+    </div>
+    <p>{resumeSummary}</p>
+    <h2>Experience</h2>
+    {experience.map(role =>
+      <div class="posting">
+        <div class="job-head"><h3>{role.role}</h3><span>{role.period}</span></div>
+        <div class="employer">{role.company} · {role.location}</div>
+        <ul>{role.bullets.map(b => <li>{b}</li>)}</ul>
+      </div>
+    )}
+    <h2>Education</h2>
+    <h3>{education.degree}</h3>
+    <p>{education.institution} · {education.location} · {education.year}</p>
   </article>
-  <aside class="resume-side" aria-label="Career at a glance"><div class="resume-stat"><strong>Since 2021</strong><span>Experience across semiconductor equipment and medical imaging</span></div><div class="resume-stat"><strong>2021</strong><span>B.E. Mechanical Engineering, The National Institute of Engineering</span></div><div class="contact-links"><a class="contact-link" href={contact.linkedin}><strong>LinkedIn</strong><span>@tejakg</span></a><a class="contact-link" href={`mailto:${contact.email}`}><strong>Email</strong><span>{contact.email}</span></a></div></aside></div></section>
-<script>document.getElementById("print-resume")?.addEventListener("click",()=>window.print());</script>
+  <script>document.getElementById("print-resume")?.addEventListener("click", () => window.print());</script>
 </Layout>

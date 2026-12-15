@@ -1,17 +1,39 @@
 ---
-const items = [['/','Home'],['/experience/','Experience'],['/projects/','Projects'],['/skills/','Skills'],['/resume/','Résumé'],['/contact/','Contact']];
-const current = Astro.url.pathname.replace(/\/+$/, '') || '/';
+import Icon from './Icon.astro';
+const items = [
+  ['/', 'Home'], ['/experience/', 'Experience'], ['/projects/', 'Case studies'],
+  ['/skills/', 'Skills'], ['/resume/', 'Résumé'], ['/contact/', 'Contact']
+];
+const current = Astro.url.pathname.replace(/\/+$/, '') + '/';
 ---
-<header class="site-header"><div class="header-inner">
-<a class="brand" href="/"><span class="brand-mark" aria-hidden="true"><svg width="25" height="18" viewBox="0 0 25 18" fill="none" focusable="false" aria-hidden="true"><path d="M2 4H12M7 4V14M22 5C17 1 13 5 13 9C13 13 17 16 22 13V9H18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Teja K G</span></a>
-<nav class="desktop-nav" aria-label="Primary navigation">{items.map(([href,label])=><a href={href} aria-current={current===(href.replace(/\/+$/,'')||'/')?'page':undefined}>{label}</a>)}</nav>
-<details class="mobile-nav"><summary>Menu <span aria-hidden="true">▾</span></summary><nav aria-label="Mobile navigation">{items.map(([href,label])=><a href={href} aria-current={current===(href.replace(/\/+$/,'')||'/')?'page':undefined}>{label}</a>)}</nav></details>
-</div></header>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/favicon.svg" width="40" height="40" alt=""/>Teja K G</a>
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      {items.map(([href,label]) => <a href={href} aria-current={current===href?'page':undefined}>
+        {href==='/contact/' && <Icon name="mail" size={18}/>}{label}
+      </a>)}
+    </nav>
+    <details class="mobile-nav">
+      <summary><Icon name="menu" size={20}/>Menu</summary>
+      <nav aria-label="Mobile navigation">
+        {items.map(([href,label]) => <a href={href} aria-current={current===href?'page':undefined}>{label}</a>)}
+      </nav>
+    </details>
+  </div>
+</header>
 <script>
   const menu = document.querySelector<HTMLDetailsElement>(".mobile-nav");
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && menu?.open) { menu.open = false; menu.querySelector("summary")?.focus(); }
+    if (event.key === "Escape" && menu?.open) {
+      menu.open = false;
+      menu.querySelector("summary")?.focus();
+    }
   });
-  document.addEventListener("click", (event) => { if (menu?.open && event.target instanceof Node && !menu.contains(event.target)) menu.open = false; });
+  function closeOutside(event: Event) {
+    if (menu?.open && event.target instanceof Node && !menu.contains(event.target)) menu.open = false;
+  }
+  document.addEventListener("click", closeOutside);
+  document.addEventListener("focusin", closeOutside);
   menu?.querySelectorAll("nav a").forEach(link => link.addEventListener("click", () => { menu.open = false; }));
 </script>

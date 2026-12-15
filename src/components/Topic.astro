@@ -1,0 +1,36 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { projects } from '../data/career';
+interface Props {
+  title: string;
+  topic: string;
+  headline: string;
+  emphasis: string;
+  intro: string;
+  cases: string[];
+  insight: string;
+}
+const { title, topic, headline, emphasis, intro, cases, insight } = Astro.props;
+const studies = cases.map(id => projects.find(p => p.id === id)!);
+---
+<Layout title={title + ' | Teja K G'} description={intro}>
+  <header class="intro">
+    <div class="kicker">{topic}</div>
+    <h1>{headline} <em>{emphasis}</em></h1>
+    <p>{intro}</p>
+  </header>
+  <section class="split row">
+    <h2>How this informs my sourcing decisions</h2>
+    <div><p>{insight}</p><a class="inline-link" href="/experience/#sourcing">Current role at GE HealthCare</a></div>
+  </section>
+  {studies.map(item =>
+    <section class="split row">
+      <div><div class="byline">{item.company}</div><h2>{item.title}</h2></div>
+      <div>
+        <p>{item.summary}</p>
+        <a class="inline-link" href={'/projects/#' + item.id}>Read the case study<span class="visually-hidden"> on {item.field.toLowerCase()}</span></a>
+      </div>
+    </section>
+  )}
+  <nav class="links end-links" aria-label="Related pages"><a href="/skills/">All skills</a><a href="/resume/">View résumé</a></nav>
+</Layout>

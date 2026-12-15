@@ -1,1 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title"><title id="title">Teja K G | Strategic Sourcing Leader</title><rect width="1200" height="630" fill="#f7f8fa"/><rect x="64" y="64" width="1072" height="502" rx="22" fill="#fff" stroke="#dce3eb" stroke-width="2"/><rect x="104" y="108" width="72" height="72" rx="14" fill="#10445f"/><text x="140" y="153" font-family="Arial,sans-serif" font-size="27" fill="#fff" text-anchor="middle" font-weight="bold">TG</text><text x="104" y="250" font-family="Arial,sans-serif" font-size="68" fill="#182536" font-weight="bold">Teja K G</text><text x="104" y="319" font-family="Arial,sans-serif" font-size="38" fill="#10445f" font-weight="bold">Strategic Sourcing Leader</text><text x="104" y="371" font-family="Arial,sans-serif" font-size="28" fill="#526176">X-ray Tubes · GE HealthCare · Bengaluru</text><path d="M104 410H1096" stroke="#dce3eb"/><text x="104" y="464" font-family="Arial,sans-serif" font-size="24" fill="#526176">Supplier strategy · Cost productivity · Engineering</text><text x="104" y="512" font-family="Arial,sans-serif" font-size="22" fill="#145b7d">teja.gowlla.in</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#102744"/>
+  <g fill="none" stroke="#436498" stroke-width="1.5" transform="translate(1170 325) rotate(-25)">
+    <circle r="410"/><circle r="426" stroke-dasharray="2 8"/>
+    <ellipse rx="370" ry="410"/><ellipse rx="295" ry="410"/><ellipse rx="200" ry="410"/><ellipse rx="100" ry="410"/>
+    <path d="M-410 0h820M-398 98h796M-398-98h796M-358 200h716M-358-200h716M-279 300h558M-279-300h558M0-410v820"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" fill="#fff">
+    <text x="72" y="107" font-size="31" fill="#aaccff">teja.gowlla.in</text>
+    <text x="67" y="264" font-size="94" font-weight="bold">Teja K G</text>
+    <text x="72" y="345" font-size="50" font-weight="bold">Strategic Sourcing Leader</text>
+    <text x="72" y="412" font-size="39" fill="#aaccff">GE HealthCare</text>
+    <path d="M72 480h95" stroke="#7aafff" stroke-width="5"/>
+    <text x="72" y="550" font-size="33">X-ray tubes for India and China</text>
+  </g>
+</svg>

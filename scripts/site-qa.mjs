@@ -61,6 +61,22 @@ try {
           assert.ok((await page.locator('main').innerText()).includes('1 September 2026'),'Exact start date missing');
           assert.ok((await page.locator('main').innerText()).includes('Aug 2026'),'Previous role end date missing');
         }
+        if(width===390 && (route==='/' || route==='/resume/' || route==='/experience/')){
+          const copy = await page.locator('main').innerText();
+          assert.ok(copy.includes('India and China'), 'Portfolio scope missing');
+          assert.ok(copy.includes('US, Europe, India and China'), 'Supplier regions missing');
+          assert.match(copy,/contract execution/i);
+          assert.match(copy,/business cases/i);
+          assert.ok(copy.includes('GE BEL in India'), 'Proposed manufacturing transfer missing');
+        }
+        if(width===390 && (route==='/' || route==='/resume/' || route==='/contact/')){
+          const [download] = await Promise.all([
+            page.waitForEvent('download', {timeout:15000}),
+            page.locator('main a[download]').click()
+          ]);
+          assert.equal(download.suggestedFilename(),'Teja-K-G-Resume.pdf');
+          assert.equal(await download.failure(),null, 'Resume download failed');
+        }
         if(width===390 && route==='/resume/'){
           await page.evaluate(()=>{window.print=()=>{document.documentElement.dataset.printCalled='yes'}});
           await page.getByRole('button',{name:'Print / save as PDF'}).click();
@@ -84,6 +100,13 @@ try {
     try{
       const url=new URL(href,base);
       const target=new URL(url); target.hash='';
+      if (target.pathname.endsWith('.pdf')) {
+        const file = await context.request.get(target.href);
+        assert.ok(file.ok(), 'PDF status ' + file.status());
+        assert.match(file.headers()['content-type'], /application\/pdf/i);
+        assert.equal((await file.body()).subarray(0,5).toString(), '%PDF-', 'Invalid PDF');
+        continue;
+      }
       await page.goto('about:blank');
       const response=await page.goto(target.href,{waitUntil:'domcontentloaded'});
       assert.ok(response?.ok(),'HTTP '+response?.status());

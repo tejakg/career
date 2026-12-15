@@ -1,0 +1,15 @@
+---
+// A decorative graticule, without pins or implied supplier locations.
+const angles = [12, 24, 36, 48, 60, 72, 84].map(deg => deg * Math.PI / 180);
+---
+<svg class="graticule" viewBox="-255 -255 510 510" fill="none" stroke="currentColor" stroke-width=".62" aria-hidden="true" focusable="false">
+  <g transform="rotate(-26)">
+    <circle r="239"/>
+    <path d="M0 -239V239 M-239 0H239" />
+    {angles.map(a => <ellipse rx={(239*Math.sin(a)).toFixed(2)} ry="239"/>)}
+    {angles.flatMap(a => [-a,a]).map(a =>
+      <line x1={-239*Math.cos(a)} y1={239*Math.sin(a)} x2={239*Math.cos(a)} y2={239*Math.sin(a)}/>
+    )}
+    <circle r="251" stroke-dasharray="2 5"/>
+  </g>
+</svg>

@@ -2,10 +2,27 @@
 import Layout from '../layouts/Layout.astro';
 import { experience, education } from '../data/career';
 ---
-<Layout title="Experience | Teja K G | Strategic Sourcing & Engineering" description="Professional experience of Teja K G across GE HealthCare and Lam Research, spanning global strategic sourcing, supplier development, manufacturing engineering, cost productivity and medical imaging.">
-  <div class="page-intro"><div class="eyebrow">Experience</div><h1>From manufacturing engineering to strategic sourcing.</h1><p>My career spans semiconductor equipment, early-stage product development and medical imaging. Since 1 September 2026, I lead global strategic sourcing for X-ray tubes at GE HealthCare.</p><div class="profile-meta"><span>Bengaluru, Karnataka</span><span>GE HealthCare</span><span>Lam Research</span><span>Medical Devices</span><span>Semiconductor Equipment</span></div></div>
-  <section><div class="timeline">
-    {experience.map((role) => <article class="role"><div class="meta"><strong>{role.company}</strong><br/>{role.period}<br/>{role.location}</div><div><h2>{role.role}</h2><p>{role.summary}</p><ul>{role.bullets.map(b => <li>{b}</li>)}</ul></div></article>)}
-  </div></section>
-  <section><div class="resume-card"><div class="section-kicker">Education</div><h2>{education.degree}</h2><p>{education.specialization} · {education.institution} · {education.location} · {education.year}</p></div></section>
+<Layout title="Experience | Teja K G | GE HealthCare & Lam Research" description="From manufacturing at Lam Research to supplier transfers and global strategic sourcing at GE HealthCare. X-ray tube portfolio supporting India and China.">
+  <header class="intro">
+    <div class="kicker">Experience</div>
+    <h1>From engineering to <em>strategic sourcing</em></h1>
+    <p>I moved into sourcing at GE HealthCare on 1 September 2026 after working on supplier transfers and validation for medical imaging systems.</p>
+  </header>
+  <div class="timeline">
+    {experience.map(role =>
+      <article class="split row" id={role.id}>
+        <div class="role-meta"><strong>{role.company}</strong><span>{role.period}</span><span>{role.location}</span></div>
+        <div>
+          <h2>{role.role}</h2>
+          <ul>{role.bullets.map(b => <li>{b}</li>)}</ul>
+          {role.link && <a class="inline-link" href={role.link.href}>{role.link.label}</a>}
+        </div>
+      </article>
+    )}
+  </div>
+  <section class="split row">
+    <div class="kicker">Education</div>
+    <div><h2>{education.degree}</h2><p>{education.institution} · {education.location} · {education.year}</p></div>
+  </section>
+  <nav class="links end-links" aria-label="More about Teja"><a href="/resume/">View résumé</a><a href="/projects/">Read case studies</a></nav>
 </Layout>

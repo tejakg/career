@@ -1,8 +1,22 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { contact } from '../data/career';
+import Icon from '../components/Icon.astro';
 ---
-<Layout title="Contact Teja K G | Strategic Sourcing & Engineering" description="Contact Teja K G in Bengaluru regarding strategic sourcing, supplier development and engineering productivity.">
-  <div class="page-intro"><div class="eyebrow">Contact</div><h1>Professional connections.</h1><p>Based in Bengaluru, India. Connect to discuss strategic sourcing, supplier development, manufacturing productivity or engineering technology.</p><div class="profile-meta"><span>Bengaluru</span><span>Strategic Sourcing</span><span>Supplier Development</span><span>Engineering</span></div></div>
-  <section><div class="contact"><div><div class="section-kicker">Professional contact</div><h2>Get in touch</h2><p class="muted">Email or LinkedIn is the best way to reach me.</p></div><div class="contact-list"><a class="contact-link" href={`mailto:${contact.email}`}><strong>Email</strong><span>{contact.email}</span></a><a class="contact-link" href={contact.linkedin}><strong>LinkedIn</strong><span>@tejakg</span></a><a class="contact-link" href={contact.github}><strong>GitHub</strong><span>tejakg</span></a><a class="contact-link" href="/resume/"><strong>Resume</strong><span>Online résumé</span></a></div></div></section>
+<Layout title="Contact Teja K G | Global Strategic Sourcing" description="Reach Teja K G in Bengaluru, India for global sourcing, category management and supplier development conversations. Email, LinkedIn and résumé.">
+  <div class="connect split">
+    <div class="intro">
+      <div class="kicker">Contact</div>
+      <h1>Get in <em>touch</em></h1>
+      <p>I’m happy to discuss global sourcing, category management and supplier development in medical devices and complex equipment.</p>
+      <p>If you’re getting in touch about a role, please include the category, location and regional scope.</p>
+      <div class="place"><Icon name="pin"/>Bengaluru, India · UTC+5:30</div>
+    </div>
+    <div class="contact-links">
+      <a href={'mailto:' + contact.email}><span>Email</span><strong>{contact.email}</strong></a>
+      <a href={contact.linkedin}><span>LinkedIn</span><strong>linkedin.com/in/tejakg</strong></a>
+      <a href={contact.pdf} download><span>Résumé</span><strong>Download PDF</strong></a>
+      <a href={contact.github}><span>GitHub</span><strong>github.com/tejakg</strong></a>
+    </div>
+  </div>
 </Layout>

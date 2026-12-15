@@ -1,33 +1,79 @@
 ---
+import '@fontsource-variable/dm-sans';
+import '@fontsource-variable/source-serif-4/wght-italic.css';
 import Header from '../components/Header.astro';
+import { contact, profile } from '../data/career';
 
-export interface Props { title: string; description: string; path?: string; image?: string; }
-const { title, description, path = Astro.url.pathname, image = '/og-image.svg' } = Astro.props;
-const canonical = new URL(path, Astro.site);
-const socialImage = new URL(image.replace(/^\//, ''), Astro.site).toString();
+interface Props { title: string; description: string; }
+const { title, description } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const socialImage = new URL('/share.png', Astro.site).href;
 const isHome = Astro.url.pathname === '/';
-const siteName = 'Teja K G';
+const personId = contact.website + '#person';
+const siteId = contact.website + '#website';
 const jsonLd = {
   '@context': 'https://schema.org', '@graph': [
-    {'@type':'Person','@id':'https://teja.gowlla.in/#person',name:'Teja K G',url:'https://teja.gowlla.in/',image:'https://teja.gowlla.in/teja-headshot.jpg',email:'mailto:teja@gowlla.in',jobTitle:'Strategic Sourcing Leader – X-ray Tubes',description:'Strategic sourcing leader for X-ray tubes with a background in manufacturing engineering, supplier development, cost productivity and automation.',worksFor:{'@type':'Organization',name:'GE HealthCare'},alumniOf:{'@type':'CollegeOrUniversity',name:'The National Institute of Engineering'},address:{'@type':'PostalAddress',addressLocality:'Bengaluru',addressRegion:'Karnataka',addressCountry:'IN'},sameAs:['https://www.linkedin.com/in/tejakg/','https://github.com/tejakg'],knowsAbout:['Strategic Sourcing','Category Strategy','Supplier Development','Cost Optimization','Manufacturing Engineering','Engineering Productivity','Manufacturing Automation','Mechanical Engineering','Electronics','Python','Hardware Test Automation','Verification and Validation','Supplier Engineering','Medical Devices','Semiconductor Manufacturing','Fixture Development','DELMIA Simulation','AI and LLM Engineering']},
-    {'@type':'WebSite','@id':'https://teja.gowlla.in/#website',url:'https://teja.gowlla.in/',name:siteName,description:'Professional engineering portfolio of Teja K G.',publisher:{'@id':'https://teja.gowlla.in/#person'}},
-    {'@type':isHome?'ProfilePage':'WebPage','@id':`${canonical.toString()}#webpage`,url:canonical.toString(),name:title,description,isPartOf:{'@id':'https://teja.gowlla.in/#website'},...(isHome?{mainEntity:{'@id':'https://teja.gowlla.in/#person'}}:{})}
+    {
+      '@type': 'Person', '@id': personId, name: 'Teja K G', url: contact.website,
+      image: new URL('/teja-headshot.jpg', Astro.site).href, email: 'mailto:' + contact.email,
+      jobTitle: 'Strategic Sourcing Leader – X-ray Tubes', description: profile,
+      worksFor: {'@type': 'Organization', name: 'GE HealthCare'},
+      alumniOf: {'@type': 'CollegeOrUniversity', name: 'The National Institute of Engineering'},
+      address: {'@type': 'PostalAddress', addressLocality: 'Bengaluru', addressRegion: 'Karnataka', addressCountry: 'IN'},
+      sameAs: [contact.linkedin, contact.github],
+      knowsAbout: ['Global strategic sourcing', 'Category management', 'Contract execution', 'Business case development', 'Supplier development', 'Supply continuity',
+        'Localization', 'Cost reduction', 'Medical imaging', 'Manufacturing engineering', 'Semiconductor equipment']
+    },
+    {'@type': 'WebSite', '@id': siteId, url: contact.website, name: 'Teja K G', description: profile, publisher: {'@id': personId}},
+    {'@type': isHome ? 'ProfilePage' : 'WebPage', '@id': canonical + '#webpage', url: canonical, name: title, description,
+     isPartOf: {'@id': siteId}, about: {'@id': personId}, ...(isHome ? {mainEntity: {'@id': personId}} : {})}
   ]
 };
 ---
+<!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="author" content="Teja K G" /><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" /><meta name="googlebot" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
-    <title>{title}</title><meta name="description" content={description} /><link rel="canonical" href={canonical.toString()} /><link rel="alternate" type="text/plain" href="/llms.txt" title="AI-readable profile summary" />
-    <meta property="og:type" content="website" /><meta property="og:site_name" content={siteName} /><meta property="og:locale" content="en_IN" /><meta property="og:url" content={canonical.toString()} /><meta property="og:title" content={title} /><meta property="og:description" content={description} /><meta property="og:image" content={socialImage} /><meta property="og:image:alt" content="Teja K G, strategic sourcing leader for X-ray tubes" />
-    <meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content={title} /><meta name="twitter:description" content={description} /><meta name="twitter:image" content={socialImage} /><meta name="theme-color" content="#ffffff" /><meta name="color-scheme" content="light" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" /><link rel="stylesheet" href="/styles.css" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Teja K G" />
+    <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="Profile summary" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Teja K G" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={socialImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Teja K G, Strategic Sourcing Leader at GE HealthCare. X-ray tubes supporting India and China." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={socialImage} />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css?v=global-1" />
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   </head>
   <body>
-    <a class="skip-link" href="#main-content">Skip to content</a><Header />
-    <main id="main-content" tabindex="-1"><slot /></main>
-    <footer class="site-footer"><div><strong>Teja K G</strong><span> · Strategic Sourcing Leader, GE HealthCare</span></div><div class="footer-links"><a href="https://www.linkedin.com/in/tejakg/" rel="me">LinkedIn</a><span>·</span><a href="mailto:teja@gowlla.in">Email</a><span>·</span><span>© {new Date().getFullYear()}</span></div></footer>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <Header/>
+    <main id="main-content" tabindex="-1" class:list={[{wrap: !isHome}]}><slot /></main>
+    <footer class="site-footer">
+      <div class="wrap foot">
+        <div><strong>Teja K G</strong><span>Bengaluru, India</span></div>
+        <div class="footer-links">
+          <a href={'mailto:' + contact.email}>{contact.email}</a>
+          <a href={contact.linkedin} rel="me">LinkedIn</a>
+          <a href="/resume/">Résumé</a>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

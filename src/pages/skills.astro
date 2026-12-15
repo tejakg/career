@@ -1,8 +1,21 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { skills } from '../data/career';
+import { competencies } from '../data/career';
 ---
-<Layout title="Strategic Sourcing & Engineering Skills | Teja K G" description="Strategic sourcing and technical skills across manufacturing engineering, engineering productivity, automation, Python, simulation, verification and validation, supplier engineering, electronics and product engineering.">
-  <div class="page-intro"><div class="eyebrow">Skills</div><h1>Capabilities and technical skills.</h1><p>Category strategy and supplier development supported by experience in regulated hardware, manufacturing processes, automation and engineering validation.</p></div>
-  <section><div class="skill-grid">{Object.entries(skills).map(([name, list]) => <div class="skill"><h2>{name}</h2><div class="pill-list">{list.map(item => <span class="pill">{item}</span>)}</div></div>)}</div></section>
+<Layout title="Skills | Teja K G | Category Management & Supplier Development" description="Teja K G’s sourcing and engineering skills, from business cases and contract execution to supplier transfers and manufacturing cost reduction.">
+  <header class="intro">
+    <div class="kicker">Skills</div>
+    <h1>Commercial and <em>technical skills</em></h1>
+    <p>Supplier decisions affect cost, quality and delivery. My experience spans the commercial decision, the supplier’s prototype and the production line.</p>
+  </header>
+  {competencies.map(skill =>
+    <section class="split row">
+      <h2>{skill.title}</h2>
+      <div><p>{skill.text}</p><a class="inline-link" href={skill.href}>{skill.label}</a></div>
+    </section>
+  )}
+  <nav class="links end-links" aria-label="Engineering background">
+    <a href="/medical-device-engineering/">Medical devices</a><a href="/semiconductor-equipment/">Semiconductor equipment</a>
+    <a href="/manufacturing-engineering/">Manufacturing engineering</a><a href="/manufacturing-automation/">Automation</a>
+  </nav>
 </Layout>

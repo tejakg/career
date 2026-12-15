@@ -1,0 +1,17 @@
+---
+const paths = {
+  globe: 'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20M12 2c5.4 5 5.4 15 0 20-5.4-5-5.4-15 0-20ZM4 6.2q8 3.4 16 0M4 17.8q8-3.4 16 0',
+  layers: 'm12 2 10 5-10 5L2 7l10-5Zm-10 10 10 5 10-5M2 17l10 5 10-5',
+  cost: 'M3 3v17h18M7 7l5 5 3-3 6 6M16 15h5v-5',
+  pin: 'M20 10c0 5.7-8 12-8 12S4 15.7 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z',
+  mail: 'M4 5h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V7q0-2 2-2Zm-1 2 9 6 9-6',
+  file: 'M6 2h8l5 5v15H5V2h1ZM14 2v6h5M9 12h6M9 16h5',
+  print: 'M6 9V3h12v6M6 18H2V9h20v9h-4M6 14h12v7H6zM18 11.5h1',
+  menu: 'M3 7h18M3 12h18M3 17h18'
+};
+interface Props { name: keyof typeof paths; size?: number }
+const { name, size = 19 } = Astro.props;
+---
+<svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false">
+  <path d={paths[name]}/>
+</svg>

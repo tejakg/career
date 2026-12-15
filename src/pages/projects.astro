@@ -1,14 +1,42 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { projects } from '../data/career';
+import { projects, transferCase } from '../data/career';
 ---
-<Layout title="Engineering Projects | Manufacturing Automation, V&V & Supplier Engineering | Teja K G" description="Detailed engineering case studies by Teja K G covering manufacturing fixtures, Python hardware automation, DELMIA simulation, medical-device supplier transition and AI/LLM documentation automation.">
-  <div class="topic-intro"><div class="eyebrow">Selected engineering work</div><h1>Selected projects and results.</h1><p>Case studies from my earlier engineering roles, covering supplier readiness, manufacturing productivity and automation. Estimated opportunities are distinguished from delivered outcomes.</p></div>
-  <section><div class="resume-card">
-    <article class="case-study" id="imu-fixture"><div class="case-meta">01<br/>Manufacturing<br/>Sensors</div><div class="case-content"><h2>IMU-Based Manufacturing Fixture</h2><p><strong>Problem.</strong> The top-plate shaft could jam in the chamber hole, causing repeated rework, long setup/assembly time and line-down risk.</p><h3>Engineering decision</h3><p>I ideated, designed and developed a fixture using IMU sensing to measure the absolute position of the top plate and chamber and quantify planar misalignment. The intent was to replace operator-dependent judgement with measurable positional information.</p><h3>Validation</h3><p>The fixture was exercised through multiple real assemblies by production technicians. Assembly time and labour-hour reduction were then measured against the prior process.</p><div class="result-callout"><strong>Result: 90% cycle-time reduction, more than $1M annual savings, and elimination of line-down events caused by the jam condition.</strong></div></div></article>
-    <article class="case-study" id="hardware-validation"><div class="case-meta">02<br/>Automation<br/>Python</div><div class="case-content"><h2>Automated Hardware Validation</h2><p><strong>Problem.</strong> Repetitive hardware validation consumed engineering time and limited throughput.</p><h3>Engineering decision</h3><p>I developed a Python-based hardware testing system to automate repeatable validation workflows and reduce manual execution.</p><h3>Validation</h3><p>The automated process was exercised against the required hardware test flow and used to support SEMI S2/S8 compliance-oriented activities.</p><div class="result-callout"><strong>Result: 50% reduction in test cycles.</strong></div></div></article>
-    <article class="case-study" id="assembly-simulation"><div class="case-meta">03<br/>Simulation<br/>DELMIA</div><div class="case-content"><h2>Assembly Workflow Simulation</h2><p><strong>Problem.</strong> Assembly planning relied heavily on physical trial and error.</p><h3>Engineering decision</h3><p>I used DELMIA to simulate assembly workflows before physical execution, allowing process issues to be identified earlier.</p><div class="result-callout"><strong>Result: 30% reduction in trial-and-error time.</strong></div></div></article>
-    <article class="case-study" id="mobile-xray-transition"><div class="case-meta">04<br/>Medical Devices<br/>Supplier</div><div class="case-content"><h2>Critical Mobile X-Ray Supplier Transition</h2><p><strong>Problem.</strong> A manufacturing shortage threatened the customer commissioning timeline for critical mobile X-ray components.</p><h3>Engineering decision</h3><p>I worked with the supplier through prototypes, assembly guidance, documentation, V&amp;V and risk-retirement testing. I also designed a fixture-based approach that allowed the tool to ship without the constrained assembly operation, with field engineering completing the deferred work during commissioning.</p><h3>Validation</h3><p>The approach preserved the required engineering and validation path while changing where the constrained assembly step occurred.</p><div class="result-callout"><strong>Result: shipment enabled while protecting the customer commissioning timeline.</strong></div></div></article>
-    <article class="case-study" id="tpi-automation"><div class="case-meta">05<br/>AI / LLM<br/>Documentation</div><div class="case-content"><h2>Test Procedure Instruction Automation</h2><p><strong>Problem.</strong> Creating Test Procedure Instructions was repetitive and documentation-heavy.</p><h3>Engineering decision</h3><p>I built a computer-vision/LLM-based hackathon solution to automate TPI documentation generation.</p><div class="result-callout"><strong>Result: hackathon finalist project with an estimated $120k/year saving opportunity.</strong></div></div></article>
-  </div></section>
+<Layout title="Case Studies | Teja K G | Global Sourcing & Manufacturing" description="Current business cases for supplier localization and manufacturing transfer at GE HealthCare, plus previous engineering outcomes in medical imaging and semiconductor equipment.">
+  <header class="intro">
+    <div class="kicker">Case studies</div>
+    <h1>Sourcing decisions and <em>engineering results</em></h1>
+    <p>My current work focuses on supplier and manufacturing transfers. The engineering projects that follow show how I’ve handled supply constraints and reduced costs in earlier roles.</p>
+    <nav class="links" aria-label="Find a case study">
+      <a href={'#' + transferCase.id}>Business cases</a>
+      {projects.map(p => <a href={'#' + p.id}>{p.field}</a>)}
+    </nav>
+  </header>
+  <article class="row split study" id={transferCase.id}>
+    <div>
+      <div class="byline">{transferCase.company}</div>
+      <h2>{transferCase.title}</h2>
+      <p class="stage">{transferCase.field}</p>
+    </div>
+    <div>
+      <h3>Changing the supplier</h3>
+      <p>{transferCase.supplier}</p>
+      <h3>Changing the manufacturing site</h3>
+      <p>{transferCase.manufacturing}</p>
+    </div>
+  </article>
+  {projects.map(p =>
+    <article class="row split study" id={p.id}>
+      <div>
+        <div class="byline">{p.company}</div>
+        <h2>{p.title}</h2>
+      </div>
+      <div>
+        <p>{p.problem}</p>
+        <p>{p.action}</p>
+        <p class="result">{p.result}</p>
+      </div>
+    </article>
+  )}
+  <nav class="links end-links" aria-label="Further reading"><a href="/experience/">View experience</a><a href="/resume/">View résumé</a></nav>
 </Layout>
