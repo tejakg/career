@@ -1,0 +1,17 @@
+---
+interface Props {
+  steps: { id: string; title: string; dates: string }[];
+}
+const { steps } = Astro.props;
+---
+<dl aria-label="Role history">
+  {steps.map(step => <div id={step.id}><dt>{step.title}</dt><dd>{step.dates}</dd></div>)}
+</dl>
+<style>
+  dl { margin: 1rem 0; font-size: 1rem }
+  div { display: flex; flex-wrap: wrap; gap: .1rem 1rem; justify-content: space-between; padding: .5rem 0; border-bottom: 1px solid var(--line) }
+  dt { font-weight: 600 }
+  dd { margin: 0; color: var(--body); font-variant-numeric: tabular-nums }
+  @media (max-width: 520px) { div { flex-direction: column } }
+  @media print { dl { font-size: 9.5pt; margin: 5px 0 } div { flex-direction: row; padding: 1px 0; border: 0 } }
+</style>

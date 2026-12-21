@@ -2,11 +2,11 @@
 import Topic from '../components/Topic.astro';
 ---
 <Topic
-  title="Manufacturing Automation & Hardware Testing"
+  title="Manufacturing Automation & Embedded Systems"
   topic="Manufacturing automation"
-  headline="Reducing repeated work in"
-  emphasis="hardware testing"
-  intro="At Lam Research I automated hardware tests in Python, used sensors to measure alignment and simulated assembly sequences in DELMIA."
-  insight="When a supplier proposes automation, I look at which manual steps disappear and what remains to be measured. A test that runs faster still has to cover the required checks."
-  cases={['hardware-validation','imu-fixture','assembly-simulation','tpi-automation']}
+  headline="Making alignment"
+  emphasis="visible"
+  intro="A technician lowering a heavy assembly needs to know when the parts are parallel. I built a fixture that put both sensor readings on one screen in real time."
+  insight="When a supplier proposes automation, I ask which step takes the most time and how an operator will use the new tool. For the alignment fixture, we counted setup time when comparing the two methods."
+  cases={['imu-fixture','tpi-automation']}
 />

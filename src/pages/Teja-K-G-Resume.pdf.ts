@@ -68,6 +68,14 @@ export async function GET() {
     y -= 14;
     line(role.company + '  |  ' + role.location, 10.2, bold, blue);
     y -= 15;
+    for (const step of role.progression ?? []) {
+      const dateX = right - regular.widthOfTextAtSize(step.dates, 10);
+      if (left + bold.widthOfTextAtSize(step.title, 10.2) + 12 > dateX) throw Error('Progression exceeds space');
+      line(step.title, 10.2, bold, body);
+      line(step.dates, 10, regular, body, dateX);
+      y -= 14;
+    }
+    if (role.progression) y -= 4;
     for (const b of role.bullets) {
       line('•', 10, bold, blue, left + 1);
       paragraph(b, 12);

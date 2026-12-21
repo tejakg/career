@@ -1,4 +1,5 @@
 ---
+import Progression from '../components/Progression.astro';
 import Layout from '../layouts/Layout.astro';
 import Icon from '../components/Icon.astro';
 import { contact, education, experience, resumeSummary } from '../data/career';
@@ -24,7 +25,8 @@ import { contact, education, experience, resumeSummary } from '../data/career';
       <div class="posting">
         <div class="job-head"><h3>{role.role}</h3><span>{role.period}</span></div>
         <div class="employer">{role.company} · {role.location}</div>
-        <ul>{role.bullets.map(b => <li>{b}</li>)}</ul>
+        {role.progression && <Progression steps={role.progression} />}
+          <ul>{role.bullets.map(b => <li>{b}</li>)}</ul>
       </div>
     )}
     <h2>Education</h2>

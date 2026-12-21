@@ -22,12 +22,9 @@ Strongest at physical engineering problems that cross disciplinary boundaries: u
 
 | Result | Engineering impact | Context |
 |---|---|---|
-| **90%** | Cycle-time reduction | IMU sensor-based manufacturing fixture |
-| **$1M+ / year** | Annual savings | Fixture and manufacturing-process improvement |
-| **50%** | Test-cycle reduction | Python-based hardware validation automation |
-| **30%** | Less trial-and-error | DELMIA assembly workflow simulation |
-| **5%** | Cycle-time improvement | Wet-deposition equipment process improvement |
-| **$120k / year** | Estimated saving opportunity | AI/LLM-based TPI documentation automation |
+| **About 90%** | Less time spent on alignment | Two-sensor fixture for deposition equipment |
+| **Three sites** | Manufacturing support | Tualatin in the US, South Korea and Malaysia |
+| **Two interns** | Mentored through their internships | Both later joined Lam full time |
 
 ---
 
@@ -61,71 +58,39 @@ Mysuru, Karnataka
 - Worked across the mechanical-electrical-software boundary to move product concepts toward practical implementation.
 
 ## Lam Research
-**Manufacturing Engineer 2 (Senior Manufacturing Engineer)** | Mar 2024 - Oct 2024  
-Bengaluru, Karnataka
 
-- Worked across manufacturing productivity, automation, fixture development, hardware testing, simulation and cross-functional engineering for semiconductor equipment.
-- Built on prior manufacturing engineering work to drive precision-process and automation improvements.
+Bengaluru, India
 
-## Lam Research
-**Manufacturing Engineer 1 (Manufacturing Engineer)** | Aug 2021 - Feb 2024  
-Bengaluru, Karnataka
+- **Senior Manufacturing Engineer (Manufacturing Engineer 2)** | Apr 2024 – Oct 2024
+- **Manufacturing Engineer II** | Apr 2023 – Mar 2024
+- **Manufacturing Engineer** | Aug 2021 – Mar 2023
+- **Engineering Intern** | Mar 2021 – Aug 2021
 
-- Reduced **wet-deposition tool cycle time by 5%** using Value Stream Mapping (VSM) and ZBRA matrix analysis.
-- Developed an **IMU sensor-based fixture** for sub-micron tolerance control, reducing cycle time by **90%** and generating **more than $1M in annual savings**.
-- Developed **Python-based hardware validation systems** that reduced test cycles by **50%** and supported SEMI S2/S8 compliance-oriented testing.
-- Used **DELMIA simulation** to model assembly workflows and reduce trial-and-error time by **30%**.
-- Served as **Scrum Master** for manufacturing team projects and coordinated technical work across functions.
-
-## Lam Research
-**Manufacturing Engineering Intern** | Mar 2021 - Aug 2021  
-Bengaluru, Karnataka
-
-- Supported manufacturing engineering activities and developed hands-on understanding of semiconductor equipment manufacturing processes and engineering workflows.
+Across my time at Lam, I supported deposition equipment manufacturing in the US, South Korea and Malaysia. I led a cycle time reduction project for wet deposition equipment in Malaysia and mentored two interns who later joined Lam full time.
 
 ---
 
 # Selected Engineering Projects
 
-## IMU-Based Manufacturing Fixture
-**Manufacturing Engineering | Sensors | Precision Fixture**
+## Deposition tool alignment fixture
 
-**Problem:** Repeated rework occurred because the top-plate shaft could jam in the chamber hole, creating assembly delays and line-down risk.
+A shaft could jam if the two halves of a tool were tilted relative to one another. Separating the parts and repeating the assembly could take two to three days.
 
-**Engineering approach:** Ideated, designed and developed an IMU-based fixture that measured the absolute position of the top plate and chamber to quantify planar misalignment. The solution was exercised through multiple real assemblies by production technicians, followed by measured time and labour-hour comparison.
+I built a fixture with an inertial measurement unit on each half. My electronics and software compared the angles, and a Python interface displayed live readings. Bench testing helped win support for the method, which I also verified on site.
 
-**Result:** **90% cycle-time reduction, more than $1M annual savings, and elimination of line-down events caused by the jam condition.**
+The alignment step took about 90% less time, including fixture setup. The check became part of the standard assembly procedure.
 
-## Automated Hardware Validation
-**Python | Hardware Test Automation | Validation**
+## Drawing downloads
 
-**Problem:** Repetitive manual hardware validation consumed engineering time and limited throughput.
-
-**Engineering approach:** Developed a Python-based testing system to automate hardware validation workflows.
-
-**Result:** **50% reduction in test cycles** with support for SEMI S2/S8 compliance-oriented testing.
-
-## Assembly Workflow Simulation
-**DELMIA | Manufacturing Simulation | Process Engineering**
-
-**Problem:** Assembly planning relied heavily on physical trial and error.
-
-**Engineering approach:** Simulated assembly workflows before physical execution to identify process issues earlier.
-
-**Result:** **30% reduction in trial-and-error time.**
+I built a tool to download engineering drawings for the 3D cable routing team.
 
 ## Mammography supplier transfer
 
 I reviewed the system and subsystem verification plans to identify tests affected by a supplier change. I worked out how a required fixture operated and helped an engineering technician recreate it in India. I carried out hardware and software tests and presented the results to the design change board. The board approved the change, and I closed the engineering change request. Implementation continued after my transition to sourcing.
 
-## Test Procedure Instruction Automation
-**AI / LLM | Computer Vision | Engineering Documentation**
+## Circuit board test documentation
 
-**Problem:** Creating Test Procedure Instructions was repetitive and documentation-heavy.
-
-**Engineering approach:** Built a computer-vision/LLM-based hackathon solution to automate TPI documentation generation.
-
-**Result:** **Hackathon finalist** with an estimated **$120k/year saving opportunity**.
+I defined the logic for an AI-assisted prototype that drafted test procedure instructions for printed circuit board assemblies. I used AI to help write the code. The project reached the hackathon finals.
 
 ---
 
@@ -141,7 +106,7 @@ Manufacturing process improvement, Value Stream Mapping, cycle-time reduction, c
 
 ## Automation & Programming
 
-Python, hardware test automation, engineering workflow automation, computer vision, AI/LLM applications, firmware development, hardware debugging.
+Python, embedded C, sensor interfaces, AI-assisted coding, engineering workflow automation, firmware development, hardware debugging.
 
 ## Mechanical & Product Engineering
 
@@ -153,15 +118,15 @@ Electronics development, PCB design, firmware development, sensor integration, I
 
 ## Verification, Validation & Quality
 
-Verification & Validation, hardware validation, risk-retirement testing, engineering test procedures, supplier V&V, SEMI S2/S8, FDA 21 CFR Part 820 environment, ISO 13485 environment, IEC 60601 environment.
+Verification & Validation, hardware validation, risk-retirement testing, engineering test procedures, supplier V&V, FDA 21 CFR Part 820 environment, ISO 13485 environment, IEC 60601 environment.
 
-## Simulation & Engineering Tools
+## Engineering Tools
 
-DELMIA simulation, CAD, Creo, ANSYS, PTC Windchill, Dassault ENOVIA, PLM / engineering data management.
+CAD, Creo, ANSYS, PTC Windchill, Dassault ENOVIA, PLM / engineering data management.
 
 ## Leadership
 
-Cross-functional technical coordination, Scrum Master experience, supplier technical coordination, prototype build leadership, engineering problem solving, technical documentation, process improvement facilitation.
+Cross-functional technical coordination, intern mentoring, supplier technical coordination, prototype build leadership, engineering problem solving, technical documentation, process improvement facilitation.
 
 ---
 
@@ -196,7 +161,7 @@ The National Institute of Engineering, Mysuru, Karnataka
 
 ### Semiconductor Equipment
 
-Manufacturing engineering, precision assembly, equipment productivity, fixture development, process improvement, test automation and supplier manufacturing programs.
+Manufacturing engineering, precision assembly, equipment productivity, fixture development, process improvement, sensor integration and supplier manufacturing programs.
 
 ### Medical Devices
 
@@ -228,9 +193,9 @@ Automation is not the objective by itself. The objective is to remove avoidable 
 
 This file is the **master career source**. Tailored job resumes should be generated from this document rather than editing the master directly.
 
-- Semiconductor roles: emphasize precision manufacturing, fixtures, cycle-time reduction, semiconductor equipment, DELMIA, Python automation and SEMI S2/S8.
+- Semiconductor roles: emphasize precision manufacturing, fixtures, cycle-time reduction, semiconductor equipment, embedded systems and Python interfaces.
 - Medical-device roles: emphasize V&V, supplier transition, localization, risk retirement, manufacturing readiness and regulated-product experience.
-- Manufacturing automation roles: emphasize Python, hardware test automation, sensors, computer vision, AI/LLM workflows, fixtures and measurable productivity improvement.
+- Manufacturing automation roles: emphasize Python, embedded C, sensors, AI-assisted documentation, fixtures and measurable productivity improvement.
 - Supplier engineering roles: emphasize supplier transfer, prototype builds, manufacturing documentation, V&V and technical issue resolution.
 - Preserve quantified achievements wherever relevant.
 - Never inflate savings, percentages, scope or ownership beyond the underlying evidence.

@@ -10,7 +10,7 @@ export const contact = {
 
 export const profile = 'Teja K G is a Strategic Sourcing Leader at GE HealthCare. He supports X-ray tube production in India and China and leads sourcing decisions for assigned new product and manufacturing transfer programs.';
 
-export const resumeSummary = 'I lead supplier selection and negotiations for assigned X-ray tube programs. At Lam Research, I built an alignment fixture that saved over US$1 million a year.';
+export const resumeSummary = 'I lead supplier selection and negotiations for X-ray tube programs. At Lam Research, I built a fixture that cut alignment time by about 90% and became part of the standard assembly procedure.';
 
 export const education = {
   degree: 'Bachelor of Engineering in Mechanical Engineering',
@@ -55,27 +55,21 @@ export const experience = [
     ]
   },
   {
-    id: 'manufacturing-2', company: 'Lam Research', role: 'Manufacturing Engineer 2',
-    period: 'Mar 2024 – Oct 2024', location: contact.location,
-    bullets: [
-      'Developed precision fixtures and improved assembly and test processes for semiconductor equipment using automation and simulation.'
-    ]
-  },
-  {
-    id: 'manufacturing-1', company: 'Lam Research', role: 'Manufacturing Engineer 1',
-    period: 'Aug 2021 – Feb 2024', location: contact.location,
-    bullets: [
-      'Developed a sensor-based alignment fixture that cut assembly cycle time by 90% and saved more than US$1 million per year.',
-      'Reduced hardware test cycles by 50% with Python automation and cut physical trial-and-error time by 30% with DELMIA assembly simulations.',
-      'Reduced wet-deposition tool cycle time by 5% through value stream mapping and ZBRA analysis.',
-      'Coordinated manufacturing projects as Scrum Master.'
+    id: 'manufacturing-2', company: 'Lam Research', role: 'Manufacturing engineering',
+    period: 'Mar 2021 – Oct 2024', location: contact.location,
+    progression: [
+      { id: 'senior-manufacturing', title: 'Senior Manufacturing Engineer', dates: 'Apr 2024 – Oct 2024' },
+      { id: 'manufacturing-ii', title: 'Manufacturing Engineer II', dates: 'Apr 2023 – Mar 2024' },
+      { id: 'manufacturing-1', title: 'Manufacturing Engineer', dates: 'Aug 2021 – Mar 2023' },
+      { id: 'internship', title: 'Engineering Intern', dates: 'Mar 2021 – Aug 2021' }
     ],
-    link: { href: '/projects/#imu-fixture', label: 'Precision assembly case study' }
-  },
-  {
-    id: 'internship', company: 'Lam Research', role: 'Manufacturing Engineering Intern',
-    period: 'Mar 2021 – Aug 2021', location: contact.location,
-    bullets: ['Supported the manufacturing engineering team on semiconductor equipment builds.']
+    bullets: [
+      'Supported deposition equipment manufacturing in the US, South Korea and Malaysia. Led a cycle time reduction project for the Malaysian plant.',
+      'Designed and built a two-sensor fixture that cut alignment time by about 90%. The method became part of the standard assembly procedure.',
+      'Built the electronics, programmed the controller in embedded C and developed a Python interface to display live angle readings.',
+      'Mentored two interns who later joined Lam Research full time.'
+    ],
+    link: { href: '/projects/#imu-fixture', label: 'How the alignment fixture reached production' }
   }
 ];
 
@@ -97,36 +91,20 @@ export const projects = [
     result: 'I presented the results to the design change board, secured approval and closed the engineering change request. The team continued implementation after I moved into sourcing.'
   },
   {
-    id: 'imu-fixture', company: 'Lam Research', field: 'Manufacturing cost',
-    title: 'Saving over US$1 million a year in assembly',
-    summary: 'A shaft kept jamming during assembly. I built a sensor fixture that let technicians check alignment before fitting the parts, cutting cycle time by 90%.',
-    problem: 'A top plate could look aligned while its shaft was still offset from the chamber opening. When the shaft jammed, technicians had to repeat the work and production could stop.',
-    action: 'I designed a fixture with an inertial measurement unit (IMU) to measure the relative alignment of the two parts. Production technicians used the fixture across repeated builds. We compared assembly time and labor hours with the original process.',
-    result: 'Cycle time fell by 90%, annual savings exceeded US$1 million and this jam stopped causing line shutdowns.'
+    id: 'imu-fixture', company: 'Lam Research', field: 'Precision assembly',
+    title: 'Checking alignment before a shaft jams',
+    summary: 'A jam could take two to three days to fix. I built a fixture that let technicians check the angle of both halves of a deposition tool before lowering one onto the other.',
+    problem: 'Technicians used tape measures and mechanical checks to line up two halves of a deposition tool. If the halves were slightly tilted relative to each other, the shaft could jam in the opening. Separating the parts and repeating the assembly could take two to three days.',
+    action: 'I mounted an inertial measurement unit (IMU) on each half and built the electronics and software to compare their angles. A live Python display showed technicians when the two halves were parallel. A bench test helped win support for the approach, and I verified it on site.',
+    result: 'The fixture cut alignment time by about 90%. Most of the remaining time went into setting up the fixture. The check became part of the standard assembly procedure.'
   },
   {
-    id: 'hardware-validation', company: 'Lam Research', field: 'Hardware validation',
-    title: 'Cutting hardware test cycles by 50%',
-    summary: 'I automated repetitive hardware checks in Python to free up engineering time.',
-    problem: 'Engineers had to repeat the same manual checks across hardware validation runs, limiting how much testing they could complete.',
-    action: 'I wrote a Python test system to run the repeatable steps and checked the automated sequence against the required hardware test process.',
-    result: 'Hardware test cycles fell by 50%. The system also supported testing related to SEMI S2 and S8.'
-  },
-  {
-    id: 'assembly-simulation', company: 'Lam Research', field: 'Process planning',
-    title: 'Testing assembly sequences before the build',
-    summary: 'Simulating the assembly sequence in DELMIA cut time spent on physical trial and error by 30%.',
-    problem: 'The team relied on physical builds to find problems in the order of assembly. Each change took more time on the equipment.',
-    action: 'I modeled the workflow in DELMIA to identify steps that would cause problems and revise the sequence before technicians began the physical build.',
-    result: 'The team spent 30% less time on physical trial and error.'
-  },
-  {
-    id: 'tpi-automation', company: 'Hackathon finalist', field: 'Documentation prototype',
-    title: 'Drafting test instructions from visual inputs',
-    summary: 'A hackathon prototype combined computer vision and a language model to draft test procedure instructions.',
-    problem: 'Preparing test procedure instructions required engineers to document similar steps repeatedly.',
-    action: 'I built a prototype that used computer vision and a large language model to draft the instructions.',
-    result: 'The project reached the hackathon finals. The estimated opportunity was US$120,000 per year.'
+    id: 'tpi-automation', company: 'Hackathon finalist', field: 'Test documentation',
+    title: 'Drafting circuit board test instructions',
+    summary: 'I worked on an AI prototype to help engineers draft test instructions for printed circuit board assemblies.',
+    problem: 'Engineers had to document the steps for testing printed circuit board assemblies. Writing those instructions involved repetitive work.',
+    action: 'I defined the logic for a tool that used machine learning to draft test procedure instructions. I used AI to help write the code.',
+    result: 'The documentation prototype reached the hackathon finals.'
   }
 ];
 
@@ -134,7 +112,7 @@ export const competencies = [
   {title: 'Global category management', text: 'I assess supplier capability against technical requirements, evaluate localization options and weigh potential savings against supply risk.', href: '/experience/#sourcing', label: 'X-ray tube sourcing at GE HealthCare'},
   {title: 'Business cases and contract execution', text: 'I work on contract execution with suppliers in the US, Europe, India and China. I contribute supplier quotes and sourcing recommendations to the program team’s business cases.', href: '/projects/#sourcing-transfers', label: 'Current business cases'},
   {title: 'Supplier development and transfers', text: 'I have worked directly with suppliers on prototype builds, assembly guidance and documentation to prepare mechanical components for production.', href: '/projects/#mammography-verification', label: 'Mammography verification'},
-  {title: 'Cost and process improvement', text: 'I use process mapping, cycle-time studies and fixture design to find where labor and rework add cost. At Lam Research, one alignment fixture saved over US$1 million annually.', href: '/projects/#imu-fixture', label: 'Assembly cost case study'},
+  {title: 'Precision assembly', text: 'I built a fixture that compared the angles of two parts before assembly. The check cut alignment time by about 90% and became standard practice.', href: '/projects/#imu-fixture', label: 'How the fixture worked'},
   {title: 'Verification and validation', text: 'I supported mobile X-ray localization and planned and executed hardware and software verification for a mammography supplier transfer.', href: '/medical-device-engineering/', label: 'Medical imaging experience'},
-  {title: 'Automation and simulation', text: 'I use Python for hardware testing, DELMIA for assembly planning and sensor data for precision manufacturing. I have also developed circuit boards and firmware for an early-stage product.', href: '/manufacturing-automation/', label: 'Automation projects'}
+  {title: 'Embedded systems and automation', text: 'I used embedded C to process sensor signals and Python to display the readings. I also built a drawing download tool for a 3D cable routing team and worked on AI-assisted test documentation.', href: '/manufacturing-automation/', label: 'Automation projects'}
 ];

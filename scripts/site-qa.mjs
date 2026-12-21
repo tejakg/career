@@ -66,6 +66,26 @@ try {
             assert.match(copy,/software tests/i);
           }
         }
+        if(width===390){
+          const copy = await page.locator('main').innerText();
+          assert.doesNotMatch(copy,/DELMIA|50%|30%|test cycles|assembly simulation|sub-micron/i);
+          if(route==='/experience/' || route==='/resume/'){
+            for (const [id, title, dates] of [
+              ['senior-manufacturing','Senior Manufacturing Engineer','Apr 2024 – Oct 2024'],
+              ['manufacturing-ii','Manufacturing Engineer II','Apr 2023 – Mar 2024'],
+              ['manufacturing-1','Manufacturing Engineer','Aug 2021 – Mar 2023'],
+              ['internship','Engineering Intern','Mar 2021 – Aug 2021']
+            ]){
+              assert.equal(await page.locator('#'+id+' dt').innerText(),title);
+              assert.equal(await page.locator('#'+id+' dd').innerText(),dates);
+            }
+          }
+          if(route==='/projects/'){
+            const fixture = await page.locator('#imu-fixture').innerText();
+            assert.match(fixture,/alignment time by about 90%/i);
+            assert.match(fixture,/parallel/i);
+          }
+        }
         if(width===390 && route==='/experience/'){
           assert.ok((await page.locator('main').innerText()).includes('1 September 2026'),'Exact start date missing');
           assert.ok((await page.locator('main').innerText()).includes('Aug 2026'),'Previous role end date missing');

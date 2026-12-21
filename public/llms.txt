@@ -12,7 +12,7 @@ On assigned programs he selects suppliers, negotiates terms, awards business and
 
 - GE HealthCare, VCP Design Engineer – Mechanical (April 2025 to August 2026). Supported three supplier transfers, including a mobile X-ray subsystem transfer to an Indian supplier. Recreated a mammography test fixture with a technician, ran hardware and software tests, and secured design change board approval.
 - Early-stage engineering startup, Head of Engineering (October 2024 to March 2025). Electronics, printed circuit boards and firmware.
-- Lam Research (March 2021 to October 2024). Manufacturing Engineering Intern, Manufacturing Engineer 1 and Manufacturing Engineer 2. A precision fixture reduced assembly cycle time by 90% and saved more than US$1 million per year. Python automation reduced hardware test cycles by 50%. DELMIA simulation cut physical trial-and-error time by 30%. These were manufacturing engineering outcomes at Lam Research.
+- Lam Research (March 2021 to October 2024). Progressed from Engineering Intern to Manufacturing Engineer, Manufacturing Engineer II and Senior Manufacturing Engineer. Built a two-sensor fixture that cut alignment time by about 90% and became part of the standard assembly procedure. Led a cycle time project in Malaysia and mentored two interns who subsequently joined Lam full time.
 
 ## Education
 
