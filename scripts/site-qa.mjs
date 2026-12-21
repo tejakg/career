@@ -70,6 +70,9 @@ try {
           const copy = await page.locator('main').innerText();
           assert.doesNotMatch(copy,/DELMIA|50%|30%|test cycles|assembly simulation|sub-micron/i);
           if(route==='/experience/' || route==='/resume/'){
+            assert.match(copy,/Dec 2024 – Mar 2025/);
+            assert.match(copy,/Apr 2025 – Aug 2026/);
+            assert.doesNotMatch(copy,/Oct 2024 – Mar 2025/);
             for (const [id, title, dates] of [
               ['senior-manufacturing','Senior Manufacturing Engineer','Apr 2024 – Oct 2024'],
               ['manufacturing-ii','Manufacturing Engineer II','Apr 2023 – Mar 2024'],

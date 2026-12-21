@@ -49,7 +49,7 @@ export const experience = [
   },
   {
     id: 'startup', company: 'Early-stage engineering startup', role: 'Head of Engineering',
-    period: 'Oct 2024 – Mar 2025', location: 'Mysuru, India',
+    period: 'Dec 2024 – Mar 2025', location: 'Mysuru, India',
     bullets: [
       'Led electronics and firmware development, from printed circuit board design to integration with the mechanical product.'
     ]

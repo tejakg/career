@@ -51,7 +51,7 @@ Variable-cost productivity and mechanical engineering for medical imaging, spann
 **Domain / compliance exposure:** medical imaging, supplier engineering, V&V, manufacturing readiness, risk retirement, FDA 21 CFR Part 820 environment, ISO 13485 environment, IEC 60601 environment.
 
 ## Early-stage Engineering Startup
-**Head of Engineering** | Oct 2024 - Mar 2025  
+**Head of Engineering** | Dec 2024 - Mar 2025  
 Mysuru, Karnataka
 
 - Led hands-on product engineering across **electronics, PCB design, firmware development and early-stage hardware/product development**.
