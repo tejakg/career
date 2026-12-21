@@ -12,7 +12,7 @@ Portfolio: https://teja.gowlla.in/
 
 ## Professional Summary
 
-Strategic sourcing leader at GE HealthCare responsible for global X-ray tube sourcing, with an engineering background in supplier programs, cost productivity, manufacturing automation and regulated medical devices.
+Strategic sourcing leader at GE HealthCare supporting X-ray tube production in India and China, with an engineering background in supplier programs, cost productivity, manufacturing automation and regulated medical devices.
 
 Strongest at physical engineering problems that cross disciplinary boundaries: understand the process, quantify the loss, engineer the intervention, automate where useful, validate with evidence, and standardize the result.
 
@@ -37,7 +37,7 @@ Strongest at physical engineering problems that cross disciplinary boundaries: u
 **Strategic Sourcing Leader – X-ray Tubes** | Sep 2026 - Present (from 1 September 2026)  
 Bengaluru, Karnataka
 
-- Lead global sourcing strategy for X-ray tubes.
+- Contribute to long-term X-ray tube strategy with the sourcing manager and lead supplier selection and negotiations for assigned programs.
 - Drive supplier development, localization and cost productivity initiatives.
 - Partner with engineering, quality and supply chain teams on supplier capability, technical requirements and supply continuity.
 
@@ -46,11 +46,10 @@ Bengaluru, Karnataka
 
 Variable-cost productivity and mechanical engineering for medical imaging, spanning supplier programs, manufacturing readiness, verification & validation, and customer-critical hardware problem solving.
 
-- Led verification and validation activities for **mobile radiography and mammography systems**.
-- Supported **supplier transition, localization and productivity programs** for critical mechanical components.
-- Worked through prototype assembly, supplier documentation, V&V and risk-retirement testing.
-- Designed a **fixture-based strategy for a critical mobile X-ray tool** that allowed shipment without a constrained assembly step, with field engineering completing the deferred assembly during commissioning to protect the customer timeline.
-- Worked across engineering, manufacturing, supplier and field teams to resolve hardware issues while preserving the required engineering and validation path.
+- Supported three supplier transfers, including localization of a mobile X-ray subsystem with an Indian supplier.
+- Developed an approved verification plan for a mammography supplier change and carried out hardware and software tests.
+- Worked with a technician to recreate a test fixture from limited documentation.
+- Presented findings to the design change board, secured approval and closed the engineering change request.
 
 **Domain / compliance exposure:** medical imaging, supplier engineering, V&V, manufacturing readiness, risk retirement, FDA 21 CFR Part 820 environment, ISO 13485 environment, IEC 60601 environment.
 
@@ -115,14 +114,9 @@ Bengaluru, Karnataka
 
 **Result:** **30% reduction in trial-and-error time.**
 
-## Critical Mobile X-Ray Supplier Transition
-**Medical Devices | Supplier Engineering | V&V**
+## Mammography supplier transfer
 
-**Problem:** A manufacturing shortage threatened the customer commissioning timeline for critical mobile X-ray components.
-
-**Engineering approach:** Worked through supplier prototypes, assembly guidance, documentation, V&V and risk retirement, and designed a fixture-based strategy to defer a constrained assembly operation to field commissioning.
-
-**Result:** Enabled shipment while protecting the customer commissioning timeline and preserving a controlled engineering/validation path.
+I reviewed the system and subsystem verification plans to identify tests affected by a supplier change. I worked out how a required fixture operated and helped an engineering technician recreate it in India. I carried out hardware and software tests and presented the results to the design change board. The board approved the change, and I closed the engineering change request. Implementation continued after my transition to sourcing.
 
 ## Test Procedure Instruction Automation
 **AI / LLM | Computer Vision | Engineering Documentation**

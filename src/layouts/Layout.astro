@@ -16,12 +16,12 @@ const jsonLd = {
     {
       '@type': 'Person', '@id': personId, name: 'Teja K G', url: contact.website,
       image: new URL('/teja-headshot.jpg', Astro.site).href, email: 'mailto:' + contact.email,
-      jobTitle: 'Strategic Sourcing Leader – X-ray Tubes', description: profile,
+      jobTitle: 'Strategic Sourcing Leader', description: profile,
       worksFor: {'@type': 'Organization', name: 'GE HealthCare'},
       alumniOf: {'@type': 'CollegeOrUniversity', name: 'The National Institute of Engineering'},
       address: {'@type': 'PostalAddress', addressLocality: 'Bengaluru', addressRegion: 'Karnataka', addressCountry: 'IN'},
       sameAs: [contact.linkedin, contact.github],
-      knowsAbout: ['Global strategic sourcing', 'Category management', 'Contract execution', 'Business case development', 'Supplier development', 'Supply continuity',
+      knowsAbout: ['Global strategic sourcing', 'Category management', 'Contract execution', 'Should-cost analysis', 'Supplier development', 'Supply continuity',
         'Localization', 'Cost reduction', 'Medical imaging', 'Manufacturing engineering', 'Semiconductor equipment']
     },
     {'@type': 'WebSite', '@id': siteId, url: contact.website, name: 'Teja K G', description: profile, publisher: {'@id': personId}},

@@ -8,9 +8,9 @@ export const contact = {
   pdf: '/Teja-K-G-Resume.pdf',
 };
 
-export const profile = 'Strategic Sourcing Leader at GE HealthCare for the X-ray tube portfolio supporting India and China. I work with suppliers in the US, Europe, India and China on contract execution and develop business cases for supplier localization and manufacturing transfers.';
+export const profile = 'Teja K G is a Strategic Sourcing Leader at GE HealthCare. He supports X-ray tube production in India and China and leads sourcing decisions for assigned new product and manufacturing transfer programs.';
 
-export const resumeSummary = 'I lead sourcing for X-ray tubes at GE HealthCare, combining global supplier development and contract execution with experience in manufacturing engineering and medical device validation. At Lam Research, my assembly fixture saved over US$1 million per year.';
+export const resumeSummary = 'I lead supplier selection and negotiations for assigned X-ray tube programs. At Lam Research, I built an alignment fixture that saved over US$1 million a year.';
 
 export const education = {
   degree: 'Bachelor of Engineering in Mechanical Engineering',
@@ -21,31 +21,31 @@ export const education = {
 
 export const priorities = [
   { icon: 'globe', title: 'Category strategy', detail: 'I assess suppliers in the US, Europe, India and China against cost, quality and supply requirements.' },
-  { icon: 'cost', title: 'Business cases', detail: 'I build business cases for supplier localization and for moving manufacturing between GE sites.' },
+  { icon: 'cost', title: 'Business cases', detail: 'I provide quotes and sourcing recommendations for the program team’s business cases.' },
   { icon: 'layers', title: 'Contract execution', detail: 'I work with suppliers, engineering and quality teams to put sourcing agreements into practice.' }
 ] as const;
 
 export const experience = [
   {
-    id: 'sourcing', company: 'GE HealthCare', role: 'Strategic Sourcing Leader – X-ray Tubes',
+    id: 'sourcing', company: 'GE HealthCare', role: 'Strategic Sourcing Leader',
     period: 'Sep 2026 – Present', location: contact.location,
     bullets: [
-      'Lead sourcing strategy and supplier development for the X-ray tube portfolio supporting India and China.',
-      'Work with suppliers across the US, Europe, India and China on contract execution and capability assessments.',
-      'Develop business cases for supplier transfers to localize sourcing and for a proposed manufacturing transfer from another GE site to GE BEL in India.',
-      'Assess cost reduction opportunities and supply risks with engineering, quality and supply chain teams.'
+      'Support production in India and China and serve as the China plant’s sourcing contact for X-ray tubes.',
+      'Work with suppliers in the US, Europe, India and China on negotiations, contract execution and delivery.',
+      'Select suppliers and award business for assigned new product introduction (NPI) and manufacturing transfer programs. Use should-cost analysis to challenge quotes.',
+      'Contribute quotes and sourcing recommendations to business cases. Built an NPI tracker in Smartsheet.'
     ],
-    link: { href: '/projects/#sourcing-transfers', label: 'Supplier localization and manufacturing transfer' }
+    link: { href: '/projects/#sourcing-transfers', label: 'Sourcing for supplier and manufacturing transfers' }
   },
   {
     id: 'imaging', company: 'GE HealthCare', role: 'VCP Design Engineer – Mechanical',
     period: 'Apr 2025 – Aug 2026', location: contact.location,
     bullets: [
-      'Led verification and validation for mobile radiography and mammography systems.',
-      'Supported supplier transfers and localization to reduce variable costs. Reviewed supplier documentation and tested prototype mechanical assemblies.',
-      'Designed a fixture-based method for field engineers to complete an assembly step during commissioning so a mobile X-ray tool could ship despite a shortage.'
+      'Supported three supplier transfers across mobile X-ray and mammography, including localization of a mobile X-ray subsystem with an Indian supplier.',
+      'Developed the mammography verification plan and executed hardware and software tests. Worked with a technician to recreate a test fixture from limited documentation.',
+      'Presented the results to the design change board, obtained approval and closed the change request.'
     ],
-    link: { href: '/projects/#mobile-xray-transition', label: 'Mobile X-ray supplier transition' }
+    link: { href: '/projects/#mammography-verification', label: 'Mammography verification case study' }
   },
   {
     id: 'startup', company: 'Early-stage engineering startup', role: 'Head of Engineering',
@@ -81,20 +81,20 @@ export const experience = [
 
 export const transferCase = {
   id: 'sourcing-transfers', title: 'Supplier localization and manufacturing transfer',
-  company: 'GE HealthCare', field: 'Business cases in progress',
-  summary: 'I’m evaluating a shift to local suppliers and a proposed transfer of manufacturing from another GE site to GE BEL in India.',
-  supplier: 'For localization, I’m building the business case for changing which supplier makes a component. The key question is whether the cost benefit holds up after accounting for qualification work and the risk of interrupting supply.',
-  manufacturing: 'I’m also developing the business case for moving manufacturing from another GE site to GE BEL in India. The question is what it would take for the receiving site to meet production and validation requirements without disrupting supply.',
+  company: 'GE HealthCare', field: 'Work in progress',
+  summary: 'I provide quotes and sourcing recommendations for the program team’s localization business cases. I’m also taking over sourcing for an existing manufacturing transfer.',
+  supplier: 'I take engineering specifications to suppliers and obtain quotes. I use those quotes and my assessment of supply risk to recommend a sourcing approach to the program team.',
+  manufacturing: 'I’m taking over sourcing for a transfer between manufacturing sites. My work includes reviewing supplier quotes against engineering requirements and negotiating terms.',
 };
 
 export const projects = [
   {
-    id: 'mobile-xray-transition', company: 'GE HealthCare', field: 'Supplier transition',
-    title: 'Protecting a mobile X‑ray delivery date',
-    summary: 'When a shortage threatened commissioning, I designed a way for field engineers to complete one assembly step at the customer site.',
-    problem: 'During a supplier transition, a shortage prevented the factory from completing one assembly step on a mobile X-ray tool. Waiting for the part would put the customer’s commissioning date at risk.',
-    action: 'In my design engineering role, I worked with the supplier on prototype assembly, documentation and testing. I designed a fixture that would allow field engineers to complete the step during commissioning. The change preserved the required verification and validation work.',
-    result: 'The tool could ship while the team kept the customer’s commissioning schedule intact.'
+    id: 'mammography-verification', company: 'GE HealthCare', field: 'Mammography verification',
+    title: 'Recreating a test fixture for a supplier change',
+    summary: 'A mammography supplier change required a test fixture with little documentation. I worked out how it functioned and worked with a technician in India to build it.',
+    problem: 'After the sourcing team selected a supplier, I worked with engineering to identify which mammography tests we needed to repeat. One test required a fixture for which we had very little documentation.',
+    action: 'I reviewed the system and subsystem verification plans and obtained approval for a plan specific to the change. I reconstructed how the fixture worked and teamed up with an engineering technician in India to build it. I carried out the hardware checks and took responsibility for the software tests.',
+    result: 'I presented the results to the design change board, secured approval and closed the engineering change request. The team continued implementation after I moved into sourcing.'
   },
   {
     id: 'imu-fixture', company: 'Lam Research', field: 'Manufacturing cost',
@@ -132,9 +132,9 @@ export const projects = [
 
 export const competencies = [
   {title: 'Global category management', text: 'I assess supplier capability against technical requirements, evaluate localization options and weigh potential savings against supply risk.', href: '/experience/#sourcing', label: 'X-ray tube sourcing at GE HealthCare'},
-  {title: 'Business cases and contract execution', text: 'I work on contract execution with suppliers in the US, Europe, India and China. I’m also building business cases for supplier localization and a proposed manufacturing transfer to GE BEL in India.', href: '/projects/#sourcing-transfers', label: 'Current business cases'},
-  {title: 'Supplier development and transfers', text: 'I have worked directly with suppliers on prototype builds, assembly guidance and documentation to prepare mechanical components for production.', href: '/projects/#mobile-xray-transition', label: 'Supplier transition case study'},
+  {title: 'Business cases and contract execution', text: 'I work on contract execution with suppliers in the US, Europe, India and China. I contribute supplier quotes and sourcing recommendations to the program team’s business cases.', href: '/projects/#sourcing-transfers', label: 'Current business cases'},
+  {title: 'Supplier development and transfers', text: 'I have worked directly with suppliers on prototype builds, assembly guidance and documentation to prepare mechanical components for production.', href: '/projects/#mammography-verification', label: 'Mammography verification'},
   {title: 'Cost and process improvement', text: 'I use process mapping, cycle-time studies and fixture design to find where labor and rework add cost. At Lam Research, one alignment fixture saved over US$1 million annually.', href: '/projects/#imu-fixture', label: 'Assembly cost case study'},
-  {title: 'Verification and validation', text: 'I led verification and validation for mobile radiography and mammography systems. My work included testing supplier changes and documenting how the team addressed technical risks.', href: '/medical-device-engineering/', label: 'Medical imaging experience'},
+  {title: 'Verification and validation', text: 'I supported mobile X-ray localization and planned and executed hardware and software verification for a mammography supplier transfer.', href: '/medical-device-engineering/', label: 'Medical imaging experience'},
   {title: 'Automation and simulation', text: 'I use Python for hardware testing, DELMIA for assembly planning and sensor data for precision manufacturing. I have also developed circuit boards and firmware for an early-stage product.', href: '/manufacturing-automation/', label: 'Automation projects'}
 ];

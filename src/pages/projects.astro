@@ -6,10 +6,11 @@ import { projects, transferCase } from '../data/career';
   <header class="intro">
     <div class="kicker">Case studies</div>
     <h1>Sourcing decisions and <em>engineering results</em></h1>
-    <p>My current work focuses on supplier and manufacturing transfers. The engineering projects that follow show how I’ve handled supply constraints and reduced costs in earlier roles.</p>
+    <p>My current work focuses on supplier and manufacturing transfers. The engineering projects that follow show how I’ve verified supplier changes and reduced costs in earlier roles.</p>
     <nav class="links" aria-label="Find a case study">
       <a href={'#' + transferCase.id}>Business cases</a>
       {projects.map(p => <a href={'#' + p.id}>{p.field}</a>)}
+      <a href="#mobile-xray-transition">Mobile X-ray</a>
     </nav>
   </header>
   <article class="row split study" id={transferCase.id}>
@@ -38,5 +39,14 @@ import { projects, transferCase } from '../data/career';
       </div>
     </article>
   )}
+  <article class="row split study" id="mobile-xray-transition">
+    <div>
+      <div class="byline">GE HealthCare</div>
+      <h2>Localizing a mobile X-ray subsystem</h2>
+    </div>
+    <div>
+      <p>We transferred a mobile X-ray subsystem to an Indian supplier for a manufacturing site in Mexico. The sourcing team selected the supplier. I supported the engineering team in India with verification, testing and documentation for the transfer.</p>
+    </div>
+  </article>
   <nav class="links end-links" aria-label="Further reading"><a href="/experience/">View experience</a><a href="/resume/">View résumé</a></nav>
 </Layout>

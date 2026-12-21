@@ -4,13 +4,13 @@
 
 ## Current scope
 
-Since 1 September 2026, Teja has led sourcing for the X-ray tube portfolio supporting India and China. He works with suppliers in the US, Europe, India and China. His responsibilities include global category strategy, supplier development, business cases, localization, cost reduction, contract execution and supply continuity.
+Teja became a Strategic Sourcing Leader at GE HealthCare on 1 September 2026. He supports X-ray tube production in India and China and is the sourcing contact for tubes at the China plant. He works with suppliers in the US, Europe, India and China.
 
-He is developing business cases for supplier transfers to support localization and a proposed manufacturing transfer from another GE site to GE BEL in India. Both are in the business case stage.
+On assigned programs he selects suppliers, negotiates terms, awards business and manages sourcing risk. He contributes to long-term category strategy with his manager and supplies quotes and recommendations for the program team’s business cases.
 
 ## Engineering experience
 
-- GE HealthCare, VCP Design Engineer – Mechanical (April 2025 to August 2026). Supplier transfers and verification and validation for medical imaging. A fixture-based approach enabled a mobile X-ray shipment while protecting the commissioning schedule.
+- GE HealthCare, VCP Design Engineer – Mechanical (April 2025 to August 2026). Supported three supplier transfers, including a mobile X-ray subsystem transfer to an Indian supplier. Recreated a mammography test fixture with a technician, ran hardware and software tests, and secured design change board approval.
 - Early-stage engineering startup, Head of Engineering (October 2024 to March 2025). Electronics, printed circuit boards and firmware.
 - Lam Research (March 2021 to October 2024). Manufacturing Engineering Intern, Manufacturing Engineer 1 and Manufacturing Engineer 2. A precision fixture reduced assembly cycle time by 90% and saved more than US$1 million per year. Python automation reduced hardware test cycles by 50%. DELMIA simulation cut physical trial-and-error time by 30%. These were manufacturing engineering outcomes at Lam Research.
 

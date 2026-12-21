@@ -57,6 +57,15 @@ try {
           const violations=accessibility.violations.map(v=>v.id+': '+v.nodes.map(n=>n.target.join(' ')).join(', '));
           assert.equal(violations.length,0,'Accessibility: '+violations.join('; '));
         }
+        if(width===390 && ['/','/experience/','/resume/','/projects/'].includes(route)){
+          const copy = await page.locator('main').innerText();
+          assert.match(copy,/mammography/i);
+          assert.doesNotMatch(copy,/commissioning|deferred assembly|shipment/i);
+          if(route==='/experience/' || route==='/resume/'){
+            assert.match(copy,/mobile X-ray subsystem/i);
+            assert.match(copy,/software tests/i);
+          }
+        }
         if(width===390 && route==='/experience/'){
           assert.ok((await page.locator('main').innerText()).includes('1 September 2026'),'Exact start date missing');
           assert.ok((await page.locator('main').innerText()).includes('Aug 2026'),'Previous role end date missing');
@@ -67,7 +76,7 @@ try {
           assert.ok(copy.includes('US, Europe, India and China'), 'Supplier regions missing');
           assert.match(copy,/contract execution/i);
           assert.match(copy,/business cases/i);
-          assert.ok(copy.includes('GE BEL in India'), 'Proposed manufacturing transfer missing');
+          assert.match(copy,/program/i);
         }
         if(width===390 && (route==='/' || route==='/resume/' || route==='/contact/')){
           const [download] = await Promise.all([
