@@ -1,42 +1,42 @@
 ---
+import AlignmentDemo from '../components/AlignmentDemo.astro';
 import Layout from '../layouts/Layout.astro';
 import { projects, transferCase } from '../data/career';
+const featured = projects.find(p => p.id === 'imu-fixture')!;
+const studies = [featured, ...projects.filter(p => p !== featured), transferCase];
 ---
-<Layout title="Case Studies | Teja K G | Global Sourcing & Manufacturing" description="Current business cases for supplier localization and manufacturing transfer at GE HealthCare, plus previous engineering outcomes in medical imaging and semiconductor equipment.">
+<Layout title="Case Studies | Teja K G | Global Sourcing & Manufacturing" description="How Teja K G used engineering cost estimates in supplier negotiations, supported manufacturing transfers and built tools for production teams.">
   <header class="intro">
     <div class="kicker">Case studies</div>
     <h1>Sourcing decisions and <em>engineering results</em></h1>
-    <p>My current work focuses on supplier and manufacturing transfers. The engineering projects that follow show how I’ve verified supplier changes and reduced costs in earlier roles.</p>
+    <p>I’ve used engineering estimates to challenge a supplier’s price and sensor data to solve a recurring assembly problem. These are the decisions behind that work.</p>
     <nav class="links" aria-label="Find a case study">
-      <a href={'#' + transferCase.id}>Business cases</a>
-      {projects.map(p => <a href={'#' + p.id}>{p.field}</a>)}
+      {studies.map(p => <a href={'#' + p.id}>{'supplier' in p ? 'Sourcing transfers' : p.field}</a>)}
       <a href="#mobile-xray-transition">Mobile X-ray</a>
     </nav>
   </header>
-  <article class="row split study" id={transferCase.id}>
-    <div>
-      <div class="byline">{transferCase.company}</div>
-      <h2>{transferCase.title}</h2>
-      <p class="stage">{transferCase.field}</p>
-    </div>
-    <div>
-      <h3>Changing the supplier</h3>
-      <p>{transferCase.supplier}</p>
-      <h3>Changing the manufacturing site</h3>
-      <p>{transferCase.manufacturing}</p>
-    </div>
-  </article>
-  {projects.map(p =>
+  {studies.map(p =>
     <article class="row split study" id={p.id}>
       <div>
         <div class="byline">{p.company}</div>
         <h2>{p.title}</h2>
+        {p.id === 'imu-fixture' && <AlignmentDemo/>}
+        {'supplier' in p && <p class="stage">{p.field}</p>}
       </div>
-      <div>
-        <p>{p.problem}</p>
-        <p>{p.action}</p>
-        <p class="result">{p.result}</p>
-      </div>
+      {'supplier' in p ? (
+        <div>
+          <h3>Changing the supplier</h3>
+          <p>{p.supplier}</p>
+          <h3>Changing the manufacturing site</h3>
+          <p>{p.manufacturing}</p>
+        </div>
+      ) : (
+        <div>
+          <p>{p.problem}</p>
+          <p>{p.action}</p>
+          <p class="result">{p.result}</p>
+        </div>
+      )}
     </article>
   )}
   <article class="row split study" id="mobile-xray-transition">

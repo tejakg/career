@@ -66,8 +66,29 @@ try {
             assert.match(copy,/software tests/i);
           }
         }
+        if(width===390 && route==='/projects/'){
+          const tilt = page.locator('#upper-angle');
+          await tilt.fill('3');
+          assert.match(await page.locator('output[for="upper-angle"]').innerText(),/Parallel in this view/);
+          await tilt.fill('-6');
+          assert.equal(await page.locator('output[for="upper-angle"]').innerText(),'9° difference');
+          const negotiation = await page.locator('#supplier-negotiation').innerText();
+          assert.match(negotiation, /purchase order for prototypes/i);
+          assert.match(negotiation, /production contract is still pending/i);
+          assert.match(await page.locator('#npi-tracker').innerText(), /rollout is still under discussion/i);
+          assert.match(await page.locator('#mobile-xray-transition').innerText(), /supplier.*India|Indian supplier/i);
+          assert.match(await page.locator('#mammography-verification').innerText(), /continued implementation after I moved/i);
+        }
         if(width===390){
           const copy = await page.locator('main').innerText();
+          if(route==='/experience/'){
+            assert.equal(await page.locator('#recognition article').count(),4);
+            assert.match(copy,/Spot Award/);
+          }
+          if(route==='/skills/' || route==='/resume/'){
+            assert.match(copy,/Google Project Management Professional Certificate/);
+            assert.match(copy,/Lean Six Sigma Yellow Belt/);
+          }
           assert.doesNotMatch(copy,/DELMIA|50%|30%|test cycles|assembly simulation|sub-micron/i);
           if(route==='/experience/' || route==='/resume/'){
             assert.match(copy,/Dec 2024 – Mar 2025/);
@@ -98,8 +119,13 @@ try {
           assert.ok(copy.includes('India and China'), 'Portfolio scope missing');
           assert.ok(copy.includes('US, Europe, India and China'), 'Supplier regions missing');
           assert.match(copy,/contract execution/i);
-          assert.match(copy,/business cases/i);
-          assert.match(copy,/program/i);
+          if(route==='/'){
+            assert.match(copy,/should-cost/i);
+            assert.equal(await page.locator('main a[href="/projects/#supplier-negotiation"]').count(),1);
+          }else{
+            assert.match(copy,/business cases/i);
+            assert.match(copy,/Smartsheet/i);
+          }
         }
         if(width===390 && (route==='/' || route==='/resume/' || route==='/contact/')){
           const [download] = await Promise.all([

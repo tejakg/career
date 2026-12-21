@@ -7,7 +7,10 @@ import { experience, education } from '../data/career';
   <header class="intro">
     <div class="kicker">Experience</div>
     <h1>From engineering to <em>strategic sourcing</em></h1>
-    <p>I moved into sourcing at GE HealthCare on 1 September 2026 after working on supplier transfers and validation for medical imaging systems.</p>
+    <p>I started as an engineering intern at Lam Research and progressed to Senior Manufacturing Engineer in just over three years. After working on electronics at a startup and validating medical imaging systems at GE HealthCare, I moved into sourcing on 1 September 2026. I wanted a greater say in which problems to tackle and how to bring people together to solve them.</p>
+    <nav class="links" aria-label="Experience sections">
+      <a href="#recognition">Awards</a><a href="/skills/#credentials">Certificates and training</a><a href="#mentoring">Mentoring</a>
+    </nav>
   </header>
   <div class="timeline">
     {experience.map(role =>
@@ -22,9 +25,43 @@ import { experience, education } from '../data/career';
       </article>
     )}
   </div>
+  <section class="split row" id="recognition">
+    <div><div class="kicker">Recognition</div><h2>Selected awards</h2></div>
+    <div class="honors">
+      <article>
+        <div class="byline">GE HealthCare</div>
+        <h3>Founder’s Mentality</h3>
+        <p>For taking responsibility for <a href="/projects/#mammography-verification">mammography verification</a>, from rebuilding a test fixture to presenting results to the change board.</p>
+      </article>
+      <article>
+        <div class="byline">Lam Research · Nov 2023</div>
+        <h3>Hackathon Excellence</h3>
+        <p>For a <a href="/projects/#tpi-automation">prototype that drafted circuit board test instructions</a> using computer vision and a language model.</p>
+      </article>
+      <article>
+        <div class="byline">Lam Research · Jan 2023</div>
+        <h3>Spot Award</h3>
+        <p>For the <a href="/projects/#imu-fixture">two-sensor alignment fixture</a> that cut the time technicians spent aligning a deposition tool by about 90%.</p>
+      </article>
+      <article>
+        <div class="byline">Lam Research · Jan 2022</div>
+        <h3>Recognition for Customer Commitment</h3>
+        <p>I worked with manufacturing teams in Malaysia and South Korea to deliver at least five fixtures during the semiconductor shortage and keep customer deliveries on schedule.</p>
+      </article>
+    </div>
+  </section>
+  <section class="split row" id="mentoring">
+    <div class="role-meta"><strong>FIRST Global (IFCA)</strong><span>Jul 2022 – Oct 2024</span><span>Volunteer</span></div>
+    <div><h2>Technical Mentor</h2><p>I helped students design, program and troubleshoot competition robots, from mechanical and electrical design to control software.</p></div>
+  </section>
   <section class="split row">
     <div class="kicker">Education</div>
     <div><h2>{education.degree}</h2><p>{education.institution} · {education.location} · {education.year}</p></div>
   </section>
   <nav class="links end-links" aria-label="More about Teja"><a href="/resume/">View résumé</a><a href="/projects/">Read case studies</a></nav>
 </Layout>
+<style>
+  .honors article + article { margin-top: 1.35rem; padding-top: 1.35rem; border-top: 1px solid var(--line) }
+  .honors h3 { font-size: 1.25rem; margin-bottom: .4rem }
+  .honors a { color: var(--blue); text-decoration: underline; text-underline-offset: .17em }
+</style>

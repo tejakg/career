@@ -32,5 +32,6 @@ const studies = cases.map(id => projects.find(p => p.id === id)!);
       </div>
     </section>
   )}
+  <slot />
   <nav class="links end-links" aria-label="Related pages"><a href="/skills/">All skills</a><a href="/resume/">View résumé</a></nav>
 </Layout>

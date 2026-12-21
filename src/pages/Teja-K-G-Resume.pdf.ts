@@ -1,5 +1,5 @@
 import { PDFDocument, PDFName, PDFString, PageSizes, StandardFonts, rgb, type PDFFont } from 'pdf-lib';
-import { contact, education, experience, resumeSummary } from '../data/career';
+import { contact, education, experience, resumeSummary, resumeCredentials } from '../data/career';
 
 // Static, selectable text. Fail a build if an edit no longer fits the one-page layout.
 export async function GET() {
@@ -83,10 +83,12 @@ export async function GET() {
     }
     y -= 11;
   }
-  heading('EDUCATION');
+  heading('EDUCATION AND CREDENTIALS');
   line(education.degree, 11.5, bold, ink);
   y -= 15;
   line([education.institution, education.location, education.year].join('  |  '), 10.4);
+  y -= 17;
+  paragraph(resumeCredentials);
   if (y < 28) throw Error('Résumé exceeds one A4 page, last baseline ' + y);
   return new Response(await pdf.save(), {headers: {'Content-Type': 'application/pdf'}});
 }

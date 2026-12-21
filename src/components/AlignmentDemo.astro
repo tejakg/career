@@ -1,0 +1,62 @@
+<figure>
+  <figcaption>How the two sensors work together</figcaption>
+  <svg viewBox="0 0 320 180" role="img" aria-label="Side view of two plates and a shaft. The sensors compare the tilt of the upper and lower plates in one plane.">
+    <defs>
+      <pattern id="guide-grid" width="16" height="16" patternUnits="userSpaceOnUse">
+        <path d="M0 16V0H16" fill="none" stroke="#dbe6f6" stroke-width="1"/>
+      </pattern>
+    </defs>
+    <rect width="320" height="180" fill="url(#guide-grid)"/>
+    <g transform="rotate(-3 160 132)">
+      <path d="M28 132H139V154H28ZM181 132H292V154H181Z" fill="#16395e"/>
+      <path d="M160 100V170" stroke="#123c78" stroke-dasharray="5 4" stroke-width="1.5"/>
+      <rect x="62" y="116" width="28" height="16" rx="3" fill="#fff" stroke="#16395e" stroke-width="2"/>
+      <circle cx="76" cy="124" r="3.5" fill="#16395e"/>
+    </g>
+    <g id="plate-top" transform="rotate(6 160 60)">
+      <path d="M28 38H292V60H173V105H147V60H28Z" fill="#154faa"/>
+      <rect x="62" y="22" width="28" height="16" rx="3" fill="#fff" stroke="#154faa" stroke-width="2"/>
+      <circle cx="76" cy="30" r="3.5" fill="#154faa"/>
+      <path d="M160 105V163" stroke="#154faa" stroke-dasharray="5 4" stroke-width="1.5"/>
+    </g>
+    <g font-size="13" font-weight="600" fill="#fff">
+      <text x="178" y="149" transform="rotate(-3 160 132)" dx="19">Lower · 3°</text>
+    </g>
+  </svg>
+  <div class="controls" hidden>
+    <label for="upper-angle">Upper tilt <span id="upper-value">−6°</span></label>
+    <input type="range" id="upper-angle" min="-9" max="9" step="1" value="-6" />
+    <output for="upper-angle">9° difference</output>
+  </div>
+  <div class="note">Match the upper tilt to the lower plate’s 3°. Equal readings mean the plates are parallel in this view. Centering the shaft is a separate check.</div>
+  <small>Illustration only. Angles are exaggerated.</small>
+</figure>
+<script>
+  const slider = document.querySelector<HTMLInputElement>('#upper-angle')!;
+  const controls = slider.parentElement!;
+  const current = controls.querySelector('#upper-value')!;
+  const plate = document.querySelector('#plate-top')!;
+  const result = controls.querySelector('output')!;
+  function compareAngles() {
+    const upper = slider.valueAsNumber;
+    const delta = Math.abs(upper - 3);
+    plate.setAttribute('transform', 'rotate(' + (-upper) + ' 160 60)');
+    current.textContent = String(upper).replace('-', '−') + '°';
+    slider.setAttribute('aria-valuetext', upper + ' degrees');
+    result.textContent = delta === 0 ? 'Parallel in this view · 0° difference' : delta + '° difference';
+  }
+  slider.addEventListener('input', compareAngles);
+  controls.hidden = false;
+  compareAngles();
+</script>
+<style>
+  figure { margin: 1.4rem 0 0; padding: 1rem; background: var(--sky); border-radius: 12px }
+  figcaption, label, output { font-weight: 650 }
+  svg { width: 100%; height: auto; margin-block: .7rem }
+  label { display: flex; justify-content: space-between }
+  label span, output { color: var(--blue); font-variant-numeric: tabular-nums }
+  input { width: 100%; height: 44px; cursor: pointer; accent-color: var(--blue); margin: 0; display: block }
+  .note { margin-top: .7rem; font-size: .95rem; color: var(--body) }
+  small { display: block; color: var(--body); margin-top: .55rem }
+  @media print { input { display: none } }
+</style>

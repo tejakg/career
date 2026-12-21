@@ -2,7 +2,7 @@
 import Progression from '../components/Progression.astro';
 import Layout from '../layouts/Layout.astro';
 import Icon from '../components/Icon.astro';
-import { contact, education, experience, resumeSummary } from '../data/career';
+import { contact, education, experience, resumeSummary, resumeCredentials } from '../data/career';
 ---
 <Layout title="Teja K G | Strategic Sourcing Leader | Résumé" description="One-page résumé of Teja K G. Global supplier strategy, contract execution and business cases at GE HealthCare. Prior engineering work at Lam Research.">
   <header class="resume-actions">
@@ -29,9 +29,10 @@ import { contact, education, experience, resumeSummary } from '../data/career';
           <ul>{role.bullets.map(b => <li>{b}</li>)}</ul>
       </div>
     )}
-    <h2>Education</h2>
+    <h2>Education and credentials</h2>
     <h3>{education.degree}</h3>
     <p>{education.institution} · {education.location} · {education.year}</p>
+    <p>{resumeCredentials}</p>
   </article>
   <script>document.getElementById("print-resume")?.addEventListener("click", () => window.print());</script>
 </Layout>

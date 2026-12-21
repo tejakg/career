@@ -6,13 +6,17 @@
 
 Teja became a Strategic Sourcing Leader at GE HealthCare on 1 September 2026. He supports X-ray tube production in India and China and is the sourcing contact for tubes at the China plant. He works with suppliers in the US, Europe, India and China.
 
-On assigned programs he selects suppliers, negotiates terms, awards business and manages sourcing risk. He contributes to long-term category strategy with his manager and supplies quotes and recommendations for the program team’s business cases.
+On assigned programs he selects suppliers, negotiates terms, awards business and manages sourcing risk. He contributes to long-term category strategy with his manager and supplies quotes and recommendations for the program team’s business cases. He built a Smartsheet workspace for his own new product introduction work, bringing together quotes, part timelines, costs and decisions.
 
 ## Engineering experience
 
 - GE HealthCare, VCP Design Engineer – Mechanical (April 2025 to August 2026). Supported three supplier transfers, including a mobile X-ray subsystem transfer to an Indian supplier. Recreated a mammography test fixture with a technician, ran hardware and software tests, and secured design change board approval.
-- Early-stage engineering startup, Head of Engineering (December 2024 to March 2025). Electronics, printed circuit boards and firmware.
+- Early-stage engineering startup, Head of Engineering (December 2024 to March 2025). Took responsibility for electronics and software, including circuit board design and firmware, and helped bring the product into production.
 - Lam Research (March 2021 to October 2024). Progressed from Engineering Intern to Manufacturing Engineer, Manufacturing Engineer II and Senior Manufacturing Engineer. Built a two-sensor fixture that cut alignment time by about 90% and became part of the standard assembly procedure. Led a cycle time project in Malaysia and mentored two interns who subsequently joined Lam full time.
+
+## Recognition and training
+
+Lam Research recognized Teja for the alignment fixture, a test documentation prototype and delivering fixtures during the semiconductor shortage. GE HealthCare recognized his work on mammography verification with a Founder’s Mentality award. He earned the Google Project Management Professional Certificate and Lean Six Sigma Yellow Belt, and completed SEMI S2/S8 training at Lam Research.
 
 ## Education
 

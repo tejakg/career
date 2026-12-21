@@ -52,7 +52,7 @@ Variable-cost productivity and mechanical engineering for medical imaging, spann
 
 ## Early-stage Engineering Startup
 **Head of Engineering** | Dec 2024 - Mar 2025  
-Mysuru, Karnataka
+India
 
 - Led hands-on product engineering across **electronics, PCB design, firmware development and early-stage hardware/product development**.
 - Worked across the mechanical-electrical-software boundary to move product concepts toward practical implementation.
@@ -66,7 +66,7 @@ Bengaluru, India
 - **Manufacturing Engineer** | Aug 2021 – Mar 2023
 - **Engineering Intern** | Mar 2021 – Aug 2021
 
-Across my time at Lam, I supported deposition equipment manufacturing in the US, South Korea and Malaysia. I led a cycle time reduction project for wet deposition equipment in Malaysia and mentored two interns who later joined Lam full time.
+Across my time at Lam, I supported deposition equipment manufacturing in the US, South Korea and Malaysia. I led a project that reduced wet deposition equipment build time in Malaysia by 5% and mentored two interns who later joined Lam full time.
 
 ---
 
@@ -83,6 +83,14 @@ The alignment step took about 90% less time, including fixture setup. The check 
 ## Drawing downloads
 
 I built a tool to download engineering drawings for the 3D cable routing team.
+
+## Recognition and credentials
+
+- GE HealthCare, Founder’s Mentality for mammography verification.
+- Lam Research, Hackathon Excellence (Nov 2023), Spot Award (Jan 2023) and Recognition for Customer Commitment (Jan 2022).
+- Google Project Management Professional Certificate, Google (May 2025).
+- Lean Six Sigma Yellow Belt, The Council for Six Sigma Certification (Nov 2024).
+- SEMI S2/S8 Compliance Training, Lam Research (Aug 2021).
 
 ## Mammography supplier transfer
 
@@ -183,7 +191,7 @@ Automation is not the objective by itself. The objective is to remove avoidable 
 
 # Career Positioning
 
-**Primary:** Strategic Sourcing + Supplier Development + Cost Productivity  
+**Primary:** Global strategic sourcing, engineering program leadership and manufacturing automation  
 **Secondary:** Semiconductor Equipment + Medical Devices + Supplier Engineering + V&V  
 **Differentiator:** Ability to move between physical manufacturing problems and software/electronics-based automation without treating them as separate engineering disciplines.
 

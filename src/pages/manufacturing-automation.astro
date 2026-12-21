@@ -9,4 +9,19 @@ import Topic from '../components/Topic.astro';
   intro="A technician lowering a heavy assembly needs to know when the parts are parallel. I built a fixture that put both sensor readings on one screen in real time."
   insight="When a supplier proposes automation, I ask which step takes the most time and how an operator will use the new tool. For the alignment fixture, we counted setup time when comparing the two methods."
   cases={['imu-fixture','tpi-automation']}
-/>
+>
+  <section class="split row" id="assembly-prototype">
+    <div><div class="byline">Lam Research · Bench prototype</div><h2>Could a button replace a two-person assembly task?</h2></div>
+    <div>
+      <p>Two technicians had to climb a ladder to assemble a heavy unit. I proposed running the assembly sequence at the push of a button.</p>
+      <p>I demonstrated the mechanism on the bench before I left Lam. Handing it over proved harder. The next engineer needed to understand how the mechanics, electronics and software worked together. The prototype never entered production.</p>
+    </div>
+  </section>
+  <section class="split row" id="personal">
+    <div><div class="byline">Personal project</div><h2>Running my own home server</h2></div>
+    <div>
+      <p>My Raspberry Pi runs Home Assistant and a set of services in Docker. I use AI tools to help write scripts and work through configuration problems. One example is a scheduled daily backup with a rolling 90-day retention period.</p>
+      <p>What I enjoy most is spotting something I keep doing by hand and finding a way to make it run on its own.</p>
+    </div>
+  </section>
+</Topic>

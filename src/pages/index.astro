@@ -2,9 +2,11 @@
 import Layout from '../layouts/Layout.astro';
 import Globe from '../components/Globe.astro';
 import Icon from '../components/Icon.astro';
-import { contact, priorities, projects, transferCase } from '../data/career';
+import { contact, priorities, projects } from '../data/career';
+const featured = projects.find(item => item.id === 'imu-fixture')!;
+const stories = projects.filter(item => ['supplier-negotiation', 'mammography-verification'].includes(item.id));
 ---
-<Layout title="Teja K G | Global Strategic Sourcing & Category Management" description="Teja K G supports X-ray tube production in India and China at GE HealthCare. Global supplier development, business cases and contract execution.">
+<Layout title="Teja K G | Engineering, Automation & Global Sourcing" description="Teja K G supports X-ray tube production in India and China at GE HealthCare. His work spans manufacturing automation at Lam Research, electronics, software and supplier transfers.">
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap hero-grid">
       <Globe/>
@@ -18,15 +20,15 @@ import { contact, priorities, projects, transferCase } from '../data/career';
       <div class="identity">
         <span>Strategic Sourcing Leader</span><span>GE HealthCare</span>
       </div>
-      <h1 id="hero-title">Global sourcing for <em>medical imaging.</em></h1>
-      <p class="lede">I support X-ray tube production in <strong>India and China</strong>. I select suppliers and negotiate terms for assigned programs, using my manufacturing experience to assess what a part should cost.</p>
+      <h1 id="hero-title">An engineer in <em>global sourcing.</em></h1>
+      <p class="lede">I built a sensor fixture that cut alignment time by about 90% at Lam Research. Today I select suppliers and negotiate terms for X-ray tube programs supporting production in <strong>India and China</strong>.</p>
       <div class="actions">
         <a class="button primary" href={contact.pdf} download><Icon name="file"/>Download résumé <span class="extension">PDF</span></a>
         <a class="button" href="/experience/">View experience</a>
       </div>
     </div>
   </section>
-  <section class="scope" aria-label="Sourcing responsibilities at GE HealthCare">
+  <section class="scope" aria-label="Experience across sourcing, product development and manufacturing">
     <div class="wrap scope-grid">
       {priorities.map(item =>
         <div><Icon name={item.icon} size={31}/><h2>{item.title}</h2><p>{item.detail}</p></div>
@@ -40,16 +42,16 @@ import { contact, priorities, projects, transferCase } from '../data/career';
     </div>
     <article class="feature split">
       <div>
-        <div class="byline">{transferCase.company} · {transferCase.field}</div>
-        <h3>{transferCase.title}</h3>
+        <div class="byline">{featured.company} · {featured.field}</div>
+        <h3>{featured.title}</h3>
       </div>
       <div>
-        <p>{transferCase.summary}</p>
-        <a class="inline-link" href={'/projects/#'+transferCase.id}>Read about my sourcing role</a>
+        <p>{featured.summary}</p>
+        <a class="inline-link" href={'/projects/#'+featured.id}>Try the alignment demo</a>
       </div>
     </article>
     <div class="stories">
-      {projects.slice(0,2).map(item =>
+      {stories.map(item =>
         <article>
           <div class="byline">{item.company} <span>·</span> {item.field}</div>
           <h3>{item.title}</h3><p>{item.summary}</p>
@@ -61,13 +63,13 @@ import { contact, priorities, projects, transferCase } from '../data/career';
   <section class="background" aria-labelledby="path">
     <div class="wrap section split">
       <div>
-        <div class="kicker">Career path</div>
-        <h2 id="path">From the factory floor to global sourcing</h2>
+        <div class="kicker">About me</div>
+        <h2 id="path">The work I’m drawn to</h2>
       </div>
       <div>
-        <p>At Lam Research, I built a sensor fixture that cut alignment time by about 90%. At GE HealthCare, I worked on supplier transfers and verified changes to medical imaging systems before moving into sourcing.</p>
-        <p>When I review a business case now, I ask what changes on the production line, how we’ll verify the change and what happens to supply in the meantime.</p>
-        <div class="links"><a href="/skills/">Explore skills</a><a href="/contact/">Get in touch</a></div>
+        <p>One of the projects I’m proudest of started with a group of friends from college. They were trying to get a hardware product into production. I took responsibility for the electronics and software, from the circuit board to the firmware.</p>
+        <p>I like deciding which problem is worth solving and bringing people together to solve it. When I got tired of hunting through spreadsheets to check the status of a single part, I built a dashboard for my own work. Now our sourcing directors want to explore using it across teams.</p>
+        <div class="links"><a href="/skills/">Explore skills</a><a href="/experience/#recognition">Awards</a><a href="/contact/">Get in touch</a></div>
       </div>
     </div>
   </section>

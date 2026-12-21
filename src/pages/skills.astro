@@ -1,21 +1,34 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { competencies } from '../data/career';
+import { competencies, credentials } from '../data/career';
 ---
-<Layout title="Skills | Teja K G | Category Management & Supplier Development" description="Teja K G’s sourcing and engineering skills, from business cases and contract execution to supplier transfers and manufacturing cost reduction.">
+<Layout title="Skills | Teja K G | Sourcing, Engineering & Automation" description="Teja K G’s sourcing and engineering skills, from business cases and contract execution to supplier transfers and manufacturing cost reduction.">
   <header class="intro">
     <div class="kicker">Skills</div>
-    <h1>Commercial and <em>technical skills</em></h1>
-    <p>Supplier decisions affect cost, quality and delivery. My experience spans the commercial decision, the supplier’s prototype and the production line.</p>
+    <h1>Sourcing, engineering <em>and automation</em></h1>
+    <p>I’ve worked on both sides of a supplier change. As an engineer, I verified that the new part worked. In sourcing, I collect quotes, challenge cost assumptions and help the program team decide whether to make the change.</p>
+    <nav class="links" aria-label="Qualifications"><a href="#credentials">Certificates and training</a><a href="/experience/#recognition">Awards</a></nav>
   </header>
   {competencies.map(skill =>
     <section class="split row">
-      <h2>{skill.title}</h2>
+      <div><p class="byline">{skill.role}</p><h2>{skill.title}</h2></div>
       <div><p>{skill.text}</p><a class="inline-link" href={skill.href}>{skill.label}</a></div>
     </section>
   )}
+  <section class="split row" id="credentials">
+    <div><div class="kicker">Qualifications</div><h2>Certificates and training</h2></div>
+    <div>
+      {credentials.map(c => <article><h3>{c.name}</h3><p>{c.issuer} · {c.date}</p></article>)}
+      <a class="inline-link" href="https://www.linkedin.com/in/tejakg/details/certifications/">All credentials on LinkedIn</a>
+    </div>
+  </section>
   <nav class="links end-links" aria-label="Engineering background">
     <a href="/medical-device-engineering/">Medical devices</a><a href="/semiconductor-equipment/">Semiconductor equipment</a>
     <a href="/manufacturing-engineering/">Manufacturing engineering</a><a href="/manufacturing-automation/">Automation</a>
   </nav>
 </Layout>
+<style>
+  #credentials article { margin-bottom: 1.4rem }
+  #credentials h3 { font-size: 1.22rem; line-height: 1.35 }
+  #credentials p { margin-top: .35rem; font-size: 1rem }
+</style>
